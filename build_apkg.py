@@ -37,12 +37,15 @@ hr#answer { border: none; border-top: 1px solid #dfe3ee; margin: 22px 0; }
 """,
 )
 
+IPA_STYLE = ' style="font-size:16px;color:#6b7280;font-weight:400;margin-top:8px"'
+
 deck = genanki.Deck(DECK_ID, "英语词汇卡（英文→中文）")
 data = json.loads((BASE / "data.json").read_text(encoding="utf-8"))
 for e in data:
+    en_field = e["en"] + (f"<div{IPA_STYLE}>{e['ipa']}</div>" if e.get("ipa") else "")
     note = genanki.Note(
         model=model,
-        fields=[e["en"], e["zh"], e["group"]],
+        fields=[en_field, e["zh"], e["group"]],
         tags=[e["group"].replace(" ", "")],
         guid=genanki.guid_for(e["en"]),
     )

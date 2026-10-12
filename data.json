@@ -2,7046 +2,8455 @@
  {
   "en": "consider",
   "zh": "考虑",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/kənsˈɪdə/"
  },
  {
   "en": "involve",
   "zh": "包含，涉及",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ɪnvˈɒlv/"
  },
  {
   "en": "tend",
   "zh": "倾向于",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/tˈɛnd/"
  },
  {
   "en": "include",
   "zh": "包括",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ɪnklˈuːd/"
  },
  {
   "en": "information",
   "zh": "信息",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ˌɪnfəmˈeɪʃən/"
  },
  {
   "en": "issue",
   "zh": "问题，发行",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ˈɪʃuː/"
  },
  {
   "en": "offer",
   "zh": "提供",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ˈɒfə/"
  },
  {
   "en": "require",
   "zh": "需要",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ɹɪkwˈaɪə/"
  },
  {
   "en": "result",
   "zh": "结果",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ɹɪzˈʌlt/"
  },
  {
   "en": "view",
   "zh": "观点",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/vjˈuː/"
  },
  {
   "en": "level",
   "zh": "水平，级别",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/lˈɛvəl/"
  },
  {
   "en": "condition",
   "zh": "条件，状况",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/kəndˈɪʃən/"
  },
  {
   "en": "earn",
   "zh": "赚取",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ˈɜːn/"
  },
  {
   "en": "likely",
   "zh": "可能的",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/lˈaɪkli/"
  },
  {
   "en": "process",
   "zh": "过程，处理",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ˈpɹɑˌsɛs/"
  },
  {
   "en": "raise",
   "zh": "提高，筹集",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ɹˈeɪz/"
  },
  {
   "en": "rate",
   "zh": "比率，速度",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ɹˈeɪt/"
  },
  {
   "en": "access",
   "zh": "访问，进入",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/ˈæksɛs/"
  },
  {
   "en": "account",
   "zh": "账户，解释",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/əkˈaʊnt/"
  },
  {
   "en": "claim",
   "zh": "声称，索赔",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/klˈeɪm/"
  },
  {
   "en": "control",
   "zh": "控制",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/kəntɹˈəʊl/"
  },
  {
   "en": "decline",
   "zh": "下降，拒绝",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/dɪklˈaɪn/"
  },
  {
   "en": "focus",
   "zh": "集中，焦点",
-  "group": "Group 01"
+  "group": "Group 01",
+  "ipa": "/fˈəʊkəs/"
  },
  {
   "en": "lack",
   "zh": "缺乏",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/lˈæk/"
  },
  {
   "en": "promote",
   "zh": "促进",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/pɹəmˈəʊt/"
  },
  {
   "en": "situation",
   "zh": "情况",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/sˌɪtʃuːˈeɪʃən/"
  },
  {
   "en": "ability",
   "zh": "能力",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/əbˈɪlətˌi/"
  },
  {
   "en": "affect",
   "zh": "影响",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/əˈfɛkt/"
  },
  {
   "en": "avoid",
   "zh": "避免",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/əvˈɔɪd/"
  },
  {
   "en": "communication",
   "zh": "交流",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/kəmjˌuːnɪkˈeɪʃən/"
  },
  {
   "en": "credit",
   "zh": "信用，学分",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/kɹˈɛdɪt/"
  },
  {
   "en": "demand",
   "zh": "需求",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/dɪmˈɑːnd/"
  },
  {
   "en": "influence",
   "zh": "影响",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/ˈɪnfluːəns/"
  },
  {
   "en": "light",
   "zh": "光，轻的",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/lˈaɪt/"
  },
  {
   "en": "limit",
   "zh": "限制",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/lˈɪmɪt/"
  },
  {
   "en": "maintain",
   "zh": "维持",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/meɪntˈeɪn/"
  },
  {
   "en": "nature",
   "zh": "自然",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/nˈeɪtʃə/"
  },
  {
   "en": "opportunity",
   "zh": "机会",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/ɒpətjˈuːnɪti/"
  },
  {
   "en": "range",
   "zh": "范围",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/ɹˈeɪndʒ/"
  },
  {
   "en": "aware",
   "zh": "意识到的",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/əwˈeə/"
  },
  {
   "en": "community",
   "zh": "社区",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/kəmjˈuːnɪtˌi/"
  },
  {
   "en": "complete",
   "zh": "完成的，完成",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/kəmplˈiːt/"
  },
  {
   "en": "concern",
   "zh": "关心，担忧",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/kənsˈɜːn/"
  },
  {
   "en": "contain",
   "zh": "包含",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/kəntˈeɪn/"
  },
  {
   "en": "contribute",
   "zh": "贡献，导致",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/kˈɒntɹɪbjˌuːt/"
  },
  {
   "en": "ensure",
   "zh": "确保",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/ɛnʃˈɔː/"
  },
  {
   "en": "environment",
   "zh": "环境",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/ɛnvˈaɪɹənmənt/"
  },
  {
   "en": "fail",
   "zh": "失败",
-  "group": "Group 02"
+  "group": "Group 02",
+  "ipa": "/fˈeɪl/"
  },
  {
   "en": "feature",
   "zh": "特征",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/fˈiːtʃə/"
  },
  {
   "en": "function",
   "zh": "功能",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/fˈʌŋkʃən/"
  },
  {
   "en": "ignore",
   "zh": "忽视",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/ɪɡnˈɔː/"
  },
  {
   "en": "impact",
   "zh": "影响",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/ˈɪmpækt/"
  },
  {
   "en": "inform",
   "zh": "通知",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/ɪnfˈɔːm/"
  },
  {
   "en": "major",
   "zh": "主要的，专业",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/mˈeɪdʒə/"
  },
  {
   "en": "nothing",
   "zh": "没有什么",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/nˈʌθɪŋ/"
  },
  {
   "en": "particularly",
   "zh": "尤其",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/pətˈɪkjʊləli/"
  },
  {
   "en": "refer",
   "zh": "参考，提到",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/ɹɪfˈɜː/"
  },
  {
   "en": "replace",
   "zh": "替换",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/ɹɪplˈeɪs/"
  },
  {
   "en": "seek",
   "zh": "寻求",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/sˈiːk/"
  },
  {
   "en": "speed",
   "zh": "速度",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/spˈiːd/"
  },
  {
   "en": "suggest",
   "zh": "建议，表明",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/sədʒˈɛst/"
  },
  {
   "en": "term",
   "zh": "术语，学期",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/tˈɜːm/"
  },
  {
   "en": "associate",
   "zh": "联想，交往",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/əˈsoʊsiˌeɪt/"
  },
  {
   "en": "association",
   "zh": "协会，联想",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/əsˈəʊsɪˈeɪʃən/"
  },
  {
   "en": "case",
   "zh": "情况，案例",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/kˈeɪs/"
  },
  {
   "en": "communicate",
   "zh": "交流",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/kəmjˈuːnɪkˌeɪt/"
  },
  {
   "en": "damage",
   "zh": "损害",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/dˈæmɪdʒ/"
  },
  {
   "en": "expense",
   "zh": "费用",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/ɛkspˈɛns/"
  },
  {
   "en": "injure",
   "zh": "伤害",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/ˈɪndʒə/"
  },
  {
   "en": "movement",
   "zh": "运动，移动",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/mˈuːvmənt/"
  },
  {
   "en": "occasion",
   "zh": "场合",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/əkˈeɪʒən/"
  },
  {
   "en": "particular",
   "zh": "特定的",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/pətˈɪkjʊlə/"
  },
  {
   "en": "pick",
   "zh": "挑选",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/pˈɪk/"
  },
  {
   "en": "practice",
   "zh": "练习，实践",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/pɹˈæktɪs/"
  },
  {
   "en": "preference",
   "zh": "偏好",
-  "group": "Group 03"
+  "group": "Group 03",
+  "ipa": "/pɹˈɛfɹəns/"
  },
  {
   "en": "risk",
   "zh": "风险",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ɹˈɪsk/"
  },
  {
   "en": "specific",
   "zh": "具体的",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/spəsˈɪfɪk/"
  },
  {
   "en": "stick",
   "zh": "坚持，棍子",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/stˈɪk/"
  },
  {
   "en": "store",
   "zh": "商店，储存",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/stˈɔː/"
  },
  {
   "en": "adapt",
   "zh": "适应",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ədˈæpt/"
  },
  {
   "en": "amount",
   "zh": "数量",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/əmˈaʊnt/"
  },
  {
   "en": "appeal",
   "zh": "吸引，呼吁",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/əpˈiːl/"
  },
  {
   "en": "apply",
   "zh": "申请，应用",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/əˈpɫaɪ/"
  },
  {
   "en": "approach",
   "zh": "方法，接近",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/əpɹˈəʊtʃ/"
  },
  {
   "en": "assume",
   "zh": "假设",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/əsˈuːm/"
  },
  {
   "en": "available",
   "zh": "可获得的",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/əvˈeɪləbəl/"
  },
  {
   "en": "benefit",
   "zh": "利益，好处",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/bˈɛnɪfˌɪt/"
  },
  {
   "en": "compound",
   "zh": "化合物，复合物",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ˈkɑmpaʊnd/"
  },
  {
   "en": "consult",
   "zh": "咨询",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/kənˈsəɫt/"
  },
  {
   "en": "convey",
   "zh": "传达",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/kənvˈeɪ/"
  },
  {
   "en": "cultivate",
   "zh": "培养",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/kˈʌltɪvˌeɪt/"
  },
  {
   "en": "distance",
   "zh": "距离",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/dˈɪstəns/"
  },
  {
   "en": "edit",
   "zh": "编辑",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ˈɛdɪt/"
  },
  {
   "en": "effective",
   "zh": "有效的",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ɪfˈɛktɪv/"
  },
  {
   "en": "employ",
   "zh": "雇用，使用",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ɛmplˈɔɪ/"
  },
  {
   "en": "estimate",
   "zh": "估计",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ˈɛstəˌmeɪt/"
  },
  {
   "en": "exchange",
   "zh": "交换",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ɛkstʃˈeɪndʒ/"
  },
  {
   "en": "exhaust",
   "zh": "耗尽，废气",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ɛɡzˈɔːst/"
  },
  {
   "en": "factor",
   "zh": "因素",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/fˈæktə/"
  },
  {
   "en": "gain",
   "zh": "获得",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ɡˈeɪn/"
  },
  {
   "en": "indicate",
   "zh": "指示，表明",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ˈɪndɪkˌeɪt/"
  },
  {
   "en": "media",
   "zh": "媒体",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/mˈiːdiːə/"
  },
  {
   "en": "refuse",
   "zh": "拒绝",
-  "group": "Group 04"
+  "group": "Group 04",
+  "ipa": "/ˈɹɛfˌjuz/"
  },
  {
   "en": "relate",
   "zh": "关联，讲述",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɹɪlˈeɪt/"
  },
  {
   "en": "respect",
   "zh": "尊重，方面",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɹɪspˈɛkt/"
  },
  {
   "en": "responsible",
   "zh": "负责任的",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɹɪspˈɒnsəbəl/"
  },
  {
   "en": "review",
   "zh": "复习，回顾",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ˌɹivˈju/"
  },
  {
   "en": "significant",
   "zh": "重要的",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/sɪɡnˈɪfɪkənt/"
  },
  {
   "en": "spot",
   "zh": "地点，发现",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/spˈɒt/"
  },
  {
   "en": "suffer",
   "zh": "遭受",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/sˈʌfə/"
  },
  {
   "en": "treat",
   "zh": "对待，治疗",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/tɹˈiːt/"
  },
  {
   "en": "various",
   "zh": "各种各样的",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/vˈeəɹɪəs/"
  },
  {
   "en": "adopt",
   "zh": "采用，收养",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ədˈɒpt/"
  },
  {
   "en": "annual",
   "zh": "每年的",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ˈænjuːəl/"
  },
  {
   "en": "attach",
   "zh": "附上",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ətˈætʃ/"
  },
  {
   "en": "attack",
   "zh": "攻击",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ətˈæk/"
  },
  {
   "en": "attract",
   "zh": "吸引",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ətɹˈækt/"
  },
  {
   "en": "award",
   "zh": "奖励",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/əwˈɔːd/"
  },
  {
   "en": "background",
   "zh": "背景",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/bˈækɡɹaʊnd/"
  },
  {
   "en": "campus",
   "zh": "校园",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/kˈæmpəs/"
  },
  {
   "en": "circumstance",
   "zh": "情况",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/sˈɜːkəmstˌæns/"
  },
  {
   "en": "commit",
   "zh": "犯（错），承诺",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/kəmˈɪt/"
  },
  {
   "en": "conflict",
   "zh": "冲突",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ˈkɑnfɫɪkt/"
  },
  {
   "en": "confuse",
   "zh": "使困惑",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/kənfjˈuːz/"
  },
  {
   "en": "considerable",
   "zh": "相当大的",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/kənsˈɪdəɹəbəl/"
  },
  {
   "en": "creative",
   "zh": "有创造力的",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/kɹiːˈeɪtɪv/"
  },
  {
   "en": "crime",
   "zh": "犯罪",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/kɹˈaɪm/"
  },
  {
   "en": "crisis",
   "zh": "危机",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/kɹˈaɪsɪs/"
  },
  {
   "en": "display",
   "zh": "展示",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/dɪsplˈeɪ/"
  },
  {
   "en": "efficient",
   "zh": "高效的",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɪfˈɪʃənt/"
  },
  {
   "en": "entire",
   "zh": "整个的",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɛntˈaɪə/"
  },
  {
   "en": "expand",
   "zh": "扩大",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɛkspˈænd/"
  },
  {
   "en": "expose",
   "zh": "暴露",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɪkˈspoʊz/"
  },
  {
   "en": "gap",
   "zh": "差距",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɡˈæp/"
  },
  {
   "en": "grant",
   "zh": "授予，承认",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɡɹˈɑːnt/"
  },
  {
   "en": "growth",
   "zh": "增长",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/ɡɹˈəʊθ/"
  },
  {
   "en": "harm",
   "zh": "伤害",
-  "group": "Group 05"
+  "group": "Group 05",
+  "ipa": "/hˈɑːm/"
  },
  {
   "en": "incident",
   "zh": "事件",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ˈɪnsɪdənt/"
  },
  {
   "en": "individual",
   "zh": "个人，个别的",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ˌɪndɪvˈɪdʒuːəl/"
  },
  {
   "en": "loss",
   "zh": "损失",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/lˈɒs/"
  },
  {
   "en": "manner",
   "zh": "方式，举止",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/mˈænə/"
  },
  {
   "en": "model",
   "zh": "模型，模特",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/mˈɒdəl/"
  },
  {
   "en": "necessarily",
   "zh": "必然地",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/nˌɛsɪsˈɛɹəli/"
  },
  {
   "en": "object",
   "zh": "物体，反对",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ˈɑbdʒɛkt/"
  },
  {
   "en": "observe",
   "zh": "观察，遵守",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ɒbzˈɜːv/"
  },
  {
   "en": "obvious",
   "zh": "明显的",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ˈɒbvɪəs/"
  },
  {
   "en": "opinion",
   "zh": "意见",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/əpˈɪniən/"
  },
  {
   "en": "property",
   "zh": "财产，属性",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/pɹˈɒpəti/"
  },
  {
   "en": "puzzle",
   "zh": "谜，使困惑",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/pˈʌzəl/"
  },
  {
   "en": "regard",
   "zh": "关于，看待",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ɹɪɡˈɑːd/"
  },
  {
   "en": "relieve",
   "zh": "减轻",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ɹɪlˈiːv/"
  },
  {
   "en": "reserve",
   "zh": "保留，预订",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ɹiˈzɝv/"
  },
  {
   "en": "reveal",
   "zh": "揭示",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ɹɪvˈiːl/"
  },
  {
   "en": "secure",
   "zh": "安全的，获得",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/sɪkjˈɔː/"
  },
  {
   "en": "side",
   "zh": "边",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/sˈaɪd/"
  },
  {
   "en": "similar",
   "zh": "相似的",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/sˈɪmɪlə/"
  },
  {
   "en": "single",
   "zh": "单一的",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/sˈɪŋɡəl/"
  },
  {
   "en": "strike",
   "zh": "罢工，打击",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/stɹˈaɪk/"
  },
  {
   "en": "supply",
   "zh": "供应",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/səˈpɫaɪ/"
  },
  {
   "en": "abstract",
   "zh": "抽象的，摘要",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ˈæbˌstɹækt/"
  },
  {
   "en": "activity",
   "zh": "活动",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/æktˈɪvɪti/"
  },
  {
   "en": "adjust",
   "zh": "调整",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ədʒˈʌst/"
  },
  {
   "en": "advocate",
   "zh": "提倡",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/ˈædvəˌkeɪt/"
  },
  {
   "en": "afford",
   "zh": "负担得起",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/əfˈɔːd/"
  },
  {
   "en": "alone",
   "zh": "独自的",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/əlˈəʊn/"
  },
  {
   "en": "appearance",
   "zh": "外貌，出现",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/əpˈiəɹəns/"
  },
  {
   "en": "approve",
   "zh": "批准",
-  "group": "Group 06"
+  "group": "Group 06",
+  "ipa": "/əpɹˈuːv/"
  },
  {
   "en": "attribute",
   "zh": "归因于，属性",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ˈætɹəbˌjut/"
  },
  {
   "en": "average",
   "zh": "平均的，平均数",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ˈævɹɪdʒ/"
  },
  {
   "en": "blame",
   "zh": "责备",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/blˈeɪm/"
  },
  {
   "en": "casual",
   "zh": "随意的",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/kˈæʒuːəl/"
  },
  {
   "en": "complex",
   "zh": "复杂的",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ˈkɑmpɫɛks/"
  },
  {
   "en": "concept",
   "zh": "概念",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/kˈɒnsɛpt/"
  },
  {
   "en": "confirm",
   "zh": "确认",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/kənfˈɜːm/"
  },
  {
   "en": "consequence",
   "zh": "后果",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/kˈɒnsɪkwəns/"
  },
  {
   "en": "consume",
   "zh": "消耗",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/kənsˈuːm/"
  },
  {
   "en": "contrast",
   "zh": "对比",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ˈkɑntɹæst/"
  },
  {
   "en": "decorate",
   "zh": "装饰",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/dˈɛkəɹˌeɪt/"
  },
  {
   "en": "define",
   "zh": "定义",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/dɪfˈaɪn/"
  },
  {
   "en": "delay",
   "zh": "延迟",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/dɪlˈeɪ/"
  },
  {
   "en": "deposit",
   "zh": "存款，押金",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/dɪpˈɒsɪt/"
  },
  {
   "en": "derive",
   "zh": "源自",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/dɪɹˈaɪv/"
  },
  {
   "en": "differ",
   "zh": "不同",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/dˈɪfə/"
  },
  {
   "en": "eliminate",
   "zh": "消除",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ɪlˈɪmɪnˌeɪt/"
  },
  {
   "en": "emotion",
   "zh": "情绪",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ɪmˈəʊʃən/"
  },
  {
   "en": "emphasis",
   "zh": "强调",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ˈɛmfəsˌɪs/"
  },
  {
   "en": "equivalent",
   "zh": "等同的",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ɪkwˈɪvələnt/"
  },
  {
   "en": "exaggerate",
   "zh": "夸大",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ɛɡzˈædʒəɹˌeɪt/"
  },
  {
   "en": "expectation",
   "zh": "期望",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ɛkspɪktˈeɪʃən/"
  },
  {
   "en": "express",
   "zh": "表达",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ɛkspɹˈɛs/"
  },
  {
   "en": "failure",
   "zh": "失败",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/fˈeɪliə/"
  },
  {
   "en": "fashion",
   "zh": "时尚",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/fˈæʃən/"
  },
  {
   "en": "impress",
   "zh": "给...深刻印象",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ˈɪmˌpɹɛs/"
  },
  {
   "en": "inquire",
   "zh": "询问",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ɪnkwˈaɪə/"
  },
  {
   "en": "involved",
   "zh": "涉及的",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ɪnvˈɒlvd/"
  },
  {
   "en": "lower",
   "zh": "降低，较低的",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/ˈɫoʊɝ/"
  },
  {
   "en": "mild",
   "zh": "温和的",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/mˈaɪld/"
  },
  {
   "en": "mood",
   "zh": "心情",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/mˈuːd/"
  },
  {
   "en": "necessary",
   "zh": "必要的",
-  "group": "Group 07"
+  "group": "Group 07",
+  "ipa": "/nˈɛsəsəɹi/"
  },
  {
   "en": "neglect",
   "zh": "忽视",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/nɪɡlˈɛkt/"
  },
  {
   "en": "nervous",
   "zh": "紧张的",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/nˈɜːvəs/"
  },
  {
   "en": "pace",
   "zh": "步伐",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/ˈpeɪs/"
  },
  {
   "en": "participate",
   "zh": "参与",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/pɑːtˈɪsɪpˌeɪt/"
  },
  {
   "en": "purchase",
   "zh": "购买",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/pˈɜːtʃɪs/"
  },
  {
   "en": "purpose",
   "zh": "目的",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/pˈɜːpəs/"
  },
  {
   "en": "regardless",
   "zh": "不管",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/ɹɪɡˈɑːdləs/"
  },
  {
   "en": "remove",
   "zh": "移除",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/ɹɪmˈuːv/"
  },
  {
   "en": "scene",
   "zh": "场景",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/sˈiːn/"
  },
  {
   "en": "shift",
   "zh": "转变，轮班",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/ʃˈɪft/"
  },
  {
   "en": "solution",
   "zh": "解决方案",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/səlˈuːʃən/"
  },
  {
   "en": "source",
   "zh": "来源",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/sˈɔːs/"
  },
  {
   "en": "step",
   "zh": "步骤",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/stˈɛp/"
  },
  {
   "en": "stuff",
   "zh": "东西，填满",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/stˈʌf/"
  },
  {
   "en": "subject",
   "zh": "主题，科目",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/ˈsəbdʒɪkt/"
  },
  {
   "en": "submit",
   "zh": "提交，屈服",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/səbmˈɪt/"
  },
  {
   "en": "symbol",
   "zh": "象征",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/sˈɪmbəl/"
  },
  {
   "en": "temper",
   "zh": "脾气",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/tˈɛmpə/"
  },
  {
   "en": "throw",
   "zh": "扔",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/θɹˈəʊ/"
  },
  {
   "en": "transform",
   "zh": "转变",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/ˈtɹænsfɔɹm/"
  },
  {
   "en": "urgent",
   "zh": "紧急的",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/ˈɜːdʒənt/"
  },
  {
   "en": "abandon",
   "zh": "放弃",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/əbˈændən/"
  },
  {
   "en": "abundant",
   "zh": "丰富的",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/əbˈʌndənt/"
  },
  {
   "en": "acceptable",
   "zh": "可接受的",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/əksˈɛptəbəl/"
  },
  {
   "en": "acquire",
   "zh": "获得",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/əkwˈaɪə/"
  },
  {
   "en": "alter",
   "zh": "改变",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/ˈɒltə/"
  },
  {
   "en": "amuse",
   "zh": "逗乐",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/əmjˈuːs/"
  },
  {
   "en": "appliance",
   "zh": "电器",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/əplˈaɪəns/"
  },
  {
   "en": "appointment",
   "zh": "约会，任命",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/əpˈɔɪntmənt/"
  },
  {
   "en": "arouse",
   "zh": "唤起",
-  "group": "Group 08"
+  "group": "Group 08",
+  "ipa": "/əɹˈaʊz/"
  },
  {
   "en": "assist",
   "zh": "协助",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/əsˈɪst/"
  },
  {
   "en": "bargain",
   "zh": "讨价还价，便宜货",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/bˈɑːɡɪn/"
  },
  {
   "en": "barrier",
   "zh": "障碍",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/bˈæɹɪə/"
  },
  {
   "en": "behalf",
   "zh": "代表",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/bɪhˈɑːf/"
  },
  {
   "en": "campaign",
   "zh": "运动，战役",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kæmpˈeɪn/"
  },
  {
   "en": "capable",
   "zh": "有能力的",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kˈeɪpəbəl/"
  },
  {
   "en": "charge",
   "zh": "收费，指控",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/ˈtʃɑɹdʒ/"
  },
  {
   "en": "combat",
   "zh": "战斗",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/ˈkɑmbæt/"
  },
  {
   "en": "composition",
   "zh": "作文，成分",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kˌɒmpəzˈɪʃən/"
  },
  {
   "en": "conceal",
   "zh": "隐藏",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kənsˈiːl/"
  },
  {
   "en": "concentrate",
   "zh": "集中",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kˈɒnsəntɹˌeɪt/"
  },
  {
   "en": "confident",
   "zh": "自信的",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kˈɒnfɪdənt/"
  },
  {
   "en": "congratulate",
   "zh": "祝贺",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kənɡɹˈætʃʊlˌeɪt/"
  },
  {
   "en": "constant",
   "zh": "不变的，常数",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kˈɒnstənt/"
  },
  {
   "en": "continual",
   "zh": "不断的",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kəntˈɪnjuːəl/"
  },
  {
   "en": "continuous",
   "zh": "连续的",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kəntˈɪnjuːəs/"
  },
  {
   "en": "cope",
   "zh": "应对",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kˈəʊp/"
  },
  {
   "en": "criticize/-ise",
   "zh": "批评",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/ˈkɹɪtɪˌsaɪz/ /ˈaɪz/"
  },
  {
   "en": "cultural",
   "zh": "文化的",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/kˈʌltʃəɹəl/"
  },
  {
   "en": "deliver",
   "zh": "递送，发表",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/dɪlˈɪvə/"
  },
  {
   "en": "deny",
   "zh": "否认",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/dɪnˈaɪ/"
  },
  {
   "en": "direction",
   "zh": "方向",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/daɪɹˈɛkʃən/"
  },
  {
   "en": "discipline",
   "zh": "纪律，学科",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/dˈɪsɪplˌɪn/"
  },
  {
   "en": "dispute",
   "zh": "争论",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/dɪspjˈuːt/"
  },
  {
   "en": "dissolve",
   "zh": "溶解",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/dɪsˈɒlv/"
  },
  {
   "en": "doubt",
   "zh": "怀疑",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/dˈaʊt/"
  },
  {
   "en": "economics",
   "zh": "经济学",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/ˌiːkənˈɒmɪks/"
  },
  {
   "en": "economist",
   "zh": "经济学家",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/ɪkˈɒnəmˌɪst/"
  },
  {
   "en": "entitle",
   "zh": "使有权",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/ɛntˈaɪtəl/"
  },
  {
   "en": "essential",
   "zh": "必要的",
-  "group": "Group 09"
+  "group": "Group 09",
+  "ipa": "/ɪsˈɛnʃəl/"
  },
  {
   "en": "exact",
   "zh": "精确的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɛɡzˈækt/"
  },
  {
   "en": "explore",
   "zh": "探索",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɛksplˈɔː/"
  },
  {
   "en": "exposure",
   "zh": "暴露",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɛkspˈəʊʒə/"
  },
  {
   "en": "faint",
   "zh": "微弱的，晕倒",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/fˈeɪnt/"
  },
  {
   "en": "favo(u)r",
   "zh": "偏爱，赞成",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/jˈuː/ /ˈɑː/"
  },
  {
   "en": "frighten",
   "zh": "使害怕",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/fɹˈaɪtən/"
  },
  {
   "en": "genuine",
   "zh": "真正的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/dʒˈɛnjuːɪn/"
  },
  {
   "en": "guide",
   "zh": "指导",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɡˈaɪd/"
  },
  {
   "en": "hint",
   "zh": "暗示",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/hˈɪnt/"
  },
  {
   "en": "illegal",
   "zh": "非法的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɪlˈiːɡəl/"
  },
  {
   "en": "imitate",
   "zh": "模仿",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ˈɪmɪtˌeɪt/"
  },
  {
   "en": "impression",
   "zh": "印象",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɪmpɹˈɛʃən/"
  },
  {
   "en": "initial",
   "zh": "最初的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɪnˈɪʃəl/"
  },
  {
   "en": "insert",
   "zh": "插入",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ˈɪnˌsɝt/"
  },
  {
   "en": "insult",
   "zh": "侮辱",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ˈɪnˌsəɫt/"
  },
  {
   "en": "liberal",
   "zh": "自由的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/lˈɪbəɹəl/"
  },
  {
   "en": "means",
   "zh": "手段",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/mˈiːnz/"
  },
  {
   "en": "minimum",
   "zh": "最小值",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/mˈɪnɪməm/"
  },
  {
   "en": "normal",
   "zh": "正常的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/nˈɔːməl/"
  },
  {
   "en": "popularity",
   "zh": "受欢迎",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/pˌɒpjʊlˈæɹɪti/"
  },
  {
   "en": "possibility",
   "zh": "可能性",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/pˌɒsəbˈɪlɪti/"
  },
  {
   "en": "practical",
   "zh": "实际的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/pɹˈæktɪkəl/"
  },
  {
   "en": "procedure",
   "zh": "程序",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/pɹəsˈiːdʒə/"
  },
  {
   "en": "progress",
   "zh": "进步",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ˈpɹɑˌɡɹɛs/"
  },
  {
   "en": "prospect",
   "zh": "前景",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ˈpɹɑspɛkt/"
  },
  {
   "en": "reality",
   "zh": "现实",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹɪˈælɪti/"
  },
  {
   "en": "reasonable",
   "zh": "合理的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹˈiːzənəbəl/"
  },
  {
   "en": "regulate",
   "zh": "调节",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹˈɛɡjuːlˌeɪt/"
  },
  {
   "en": "release",
   "zh": "释放",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹiˈɫis/"
  },
  {
   "en": "relevant",
   "zh": "相关的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹˈɛlɪvənt/"
  },
  {
   "en": "represent",
   "zh": "代表",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ˌɹɛpɹɪˈzɛnt/"
  },
  {
   "en": "request",
   "zh": "请求",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹɪkwˈɛst/"
  },
  {
   "en": "resist",
   "zh": "抵抗",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹɪsˈɪst/"
  },
  {
   "en": "retain",
   "zh": "保留",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹɪtˈeɪn/"
  },
  {
   "en": "rights",
   "zh": "权利",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹˈaɪts/"
  },
  {
   "en": "rigid",
   "zh": "僵硬的",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/ɹˈɪdʒɪd/"
  },
  {
   "en": "secretary",
   "zh": "秘书",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/sˈɛkɹətɹˌi/"
  },
  {
   "en": "series",
   "zh": "系列",
-  "group": "Group 10"
+  "group": "Group 10",
+  "ipa": "/sˈiəɹiz/"
  },
  {
   "en": "slight",
   "zh": "轻微的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/slˈaɪt/"
  },
  {
   "en": "specialize/-ise",
   "zh": "专门从事",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/ˈspɛʃəˌɫaɪz/ /ˈaɪz/"
  },
  {
   "en": "stimulate",
   "zh": "刺激",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/stˈɪmjʊlˌeɪt/"
  },
  {
   "en": "sufficient",
   "zh": "充足的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/səfˈɪʃənt/"
  },
  {
   "en": "sustain",
   "zh": "维持",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/səstˈeɪn/"
  },
  {
   "en": "tedious",
   "zh": "乏味的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/tˈiːdɪəs/"
  },
  {
   "en": "tough",
   "zh": "艰难的，坚韧的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/tˈʌf/"
  },
  {
   "en": "transfer",
   "zh": "转移",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/ˈtɹænsfɝ/"
  },
  {
   "en": "undergo",
   "zh": "经历",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/ˌʌndəɡˈəʊ/"
  },
  {
   "en": "viewer",
   "zh": "观众",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/vjˈuːə/"
  },
  {
   "en": "vision",
   "zh": "视野，视力",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/vˈɪʒən/"
  },
  {
   "en": "worth",
   "zh": "值得，价值",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/wˈɜːθ/"
  },
  {
   "en": "yield",
   "zh": "屈服，产量",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/jˈiːld/"
  },
  {
   "en": "absorb",
   "zh": "吸收",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əbsˈɔːb/"
  },
  {
   "en": "absorbed",
   "zh": "全神贯注的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əbsˈɔːbd/"
  },
  {
   "en": "accomplish",
   "zh": "完成",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əkˈɒmplɪʃ/"
  },
  {
   "en": "accumulate",
   "zh": "积累",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əkjˈuːmjʊlˌeɪt/"
  },
  {
   "en": "acquaintance",
   "zh": "熟人",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əkwˈeɪntəns/"
  },
  {
   "en": "adequate",
   "zh": "足够的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/ˈædɪkwət/"
  },
  {
   "en": "administrative",
   "zh": "行政的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/ədmˈɪnɪstɹətˌɪv/"
  },
  {
   "en": "alert",
   "zh": "警觉的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əlˈɜːt/"
  },
  {
   "en": "ambition",
   "zh": "雄心",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/æmbˈɪʃən/"
  },
  {
   "en": "anxiety",
   "zh": "焦虑",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/æŋzˈaɪəti/"
  },
  {
   "en": "application",
   "zh": "申请，应用",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/ˌæplɪkˈeɪʃən/"
  },
  {
   "en": "arise",
   "zh": "出现",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əɹˈaɪz/"
  },
  {
   "en": "arrange",
   "zh": "安排",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əɹˈeɪndʒ/"
  },
  {
   "en": "assumption",
   "zh": "假设",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əsˈʌmpʃən/"
  },
  {
   "en": "attraction",
   "zh": "吸引",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/ətɹˈækʃən/"
  },
  {
   "en": "attractive",
   "zh": "有吸引力的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/ətɹˈæktɪv/"
  },
  {
   "en": "authority",
   "zh": "权威",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/əθˈɒɹɪtˌi/"
  },
  {
   "en": "beneficial",
   "zh": "有益的",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/bˌɛnɪfˈɪʃəl/"
  },
  {
   "en": "boast",
   "zh": "吹嘘",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/bˈəʊst/"
  },
  {
   "en": "burst",
   "zh": "爆发",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/bˈɜːst/"
  },
  {
   "en": "chase",
   "zh": "追逐",
-  "group": "Group 11"
+  "group": "Group 11",
+  "ipa": "/tʃˈeɪs/"
  },
  {
   "en": "chill",
   "zh": "寒冷，放松",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/tʃˈɪl/"
  },
  {
   "en": "clumsy",
   "zh": "笨拙的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/klˈʌmzi/"
  },
  {
   "en": "coastal",
   "zh": "沿海的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kˈəʊstəl/"
  },
  {
   "en": "competent",
   "zh": "有能力的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kˈɒmpɪtənt/"
  },
  {
   "en": "competitor",
   "zh": "竞争者",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kəmpˈɛtɪtə/"
  },
  {
   "en": "complicated",
   "zh": "复杂的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kˈɒmplɪkˌeɪtɪd/"
  },
  {
   "en": "compose",
   "zh": "组成，创作",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kəmpˈəʊz/"
  },
  {
   "en": "comprehensive",
   "zh": "全面的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kˌɒmpɹɪhˈɛnsɪv/"
  },
  {
   "en": "confront",
   "zh": "面对",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kənfɹˈʌnt/"
  },
  {
   "en": "connect",
   "zh": "连接",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kənˈɛkt/"
  },
  {
   "en": "conscious",
   "zh": "有意识的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kˈɒnʃəs/"
  },
  {
   "en": "consistent",
   "zh": "一致的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kənsˈɪstənt/"
  },
  {
   "en": "content",
   "zh": "内容，满足的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/ˈkɑntɛnt/"
  },
  {
   "en": "contrary",
   "zh": "相反的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/ˈkɑntɹɛɹi/"
  },
  {
   "en": "controversy",
   "zh": "争议",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kˈɒntɹəvˌɜːsi/"
  },
  {
   "en": "convenient",
   "zh": "方便的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kənvˈiːnɪənt/"
  },
  {
   "en": "cooperation",
   "zh": "合作",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kəʊˈɒpəɹˈeɪʃən/"
  },
  {
   "en": "coordinate",
   "zh": "协调",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/koʊˈɔɹdəˌneɪt/"
  },
  {
   "en": "count",
   "zh": "数，重要",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kˈaʊnt/"
  },
  {
   "en": "crash",
   "zh": "碰撞，崩溃",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kɹˈæʃ/"
  },
  {
   "en": "critical",
   "zh": "关键的，批评的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/kɹˈɪtɪkəl/"
  },
  {
   "en": "debate",
   "zh": "辩论",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/dɪbˈeɪt/"
  },
  {
   "en": "deceive",
   "zh": "欺骗",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/dɪsˈiːv/"
  },
  {
   "en": "demanding",
   "zh": "要求高的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/dɪmˈɑːndɪŋ/"
  },
  {
   "en": "demonstrate",
   "zh": "演示，证明",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/dˈɛmənstɹˌeɪt/"
  },
  {
   "en": "descend",
   "zh": "下降",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/dɪsˈɛnd/"
  },
  {
   "en": "distribute",
   "zh": "分配",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/dˈɪstɹɪbjˌuːt/"
  },
  {
   "en": "embrace",
   "zh": "拥抱",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/ɛmbɹˈeɪs/"
  },
  {
   "en": "enclose",
   "zh": "附上",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/ɛnklˈəʊz/"
  },
  {
   "en": "endure",
   "zh": "忍受",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/ɛndjˈɔː/"
  },
  {
   "en": "enforce",
   "zh": "执行",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/ɛnfˈɔːs/"
  },
  {
   "en": "enormous",
   "zh": "巨大的",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/ɪnˈɔːməs/"
  },
  {
   "en": "equip",
   "zh": "装备",
-  "group": "Group 12"
+  "group": "Group 12",
+  "ipa": "/ɪkwˈɪp/"
  },
  {
   "en": "exception",
   "zh": "例外",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɛksˈɛpʃən/"
  },
  {
   "en": "excessive",
   "zh": "过度的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɛksˈɛsɪv/"
  },
  {
   "en": "exert",
   "zh": "施加",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɛɡzˈɜːt/"
  },
  {
   "en": "exhibition",
   "zh": "展览",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɛksɪbˈɪʃən/"
  },
  {
   "en": "expansion",
   "zh": "扩张",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɛkspˈænʃən/"
  },
  {
   "en": "exploit",
   "zh": "利用，开发",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ˈɛksˌpɫɔɪt/"
  },
  {
   "en": "extension",
   "zh": "延伸",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɛkstˈɛnʃən/"
  },
  {
   "en": "extent",
   "zh": "程度",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɛkstˈɛnt/"
  },
  {
   "en": "familiar",
   "zh": "熟悉的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/fəmˈɪliə/"
  },
  {
   "en": "fare",
   "zh": "车费",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/fˈeə/"
  },
  {
   "en": "favo(u)rable",
   "zh": "有利的，赞成的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/jˈuː/"
  },
  {
   "en": "former",
   "zh": "前者的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/fˈɔːmə/"
  },
  {
   "en": "functional",
   "zh": "功能的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/fˈʌŋkʃənəl/"
  },
  {
   "en": "generate",
   "zh": "产生",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/dʒˈɛnəɹˌeɪt/"
  },
  {
   "en": "generous",
   "zh": "慷慨的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/dʒˈɛnəɹəs/"
  },
  {
   "en": "globe",
   "zh": "地球仪，全球",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɡlˈəʊb/"
  },
  {
   "en": "grip",
   "zh": "紧握",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɡɹˈɪp/"
  },
  {
   "en": "harsh",
   "zh": "严酷的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/hˈɑːʃ/"
  },
  {
   "en": "hurt",
   "zh": "受伤",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/hˈɜːt/"
  },
  {
   "en": "illustrate",
   "zh": "说明",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ˈɪləstɹˌeɪt/"
  },
  {
   "en": "indispensable",
   "zh": "不可或缺的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ˌɪndɪspˈɛnsəbəl/"
  },
  {
   "en": "inevitable",
   "zh": "不可避免的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɪnˈɛvɪtəbəl/"
  },
  {
   "en": "innocent",
   "zh": "无辜的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ˈɪnəsənt/"
  },
  {
   "en": "inspire",
   "zh": "启发",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɪnspˈaɪə/"
  },
  {
   "en": "instant",
   "zh": "立刻的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ˈɪnstənt/"
  },
  {
   "en": "instruct",
   "zh": "指导",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɪnstɹˈʌkt/"
  },
  {
   "en": "insure",
   "zh": "给...保险",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ɪnʃˈɔː/"
  },
  {
   "en": "integrate",
   "zh": "整合",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ˈɪntɪɡɹˌeɪt/"
  },
  {
   "en": "interval",
   "zh": "间隔",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/ˈɪntəvəl/"
  },
  {
   "en": "lest",
   "zh": "以免",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/lˈɛst/"
  },
  {
   "en": "liable",
   "zh": "有责任的，易于...的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/lˈaɪəbəl/"
  },
  {
   "en": "lively",
   "zh": "活泼的",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/lˈaɪvli/"
  },
  {
   "en": "method",
   "zh": "方法",
-  "group": "Group 13"
+  "group": "Group 13",
+  "ipa": "/mˈɛθəd/"
  },
  {
   "en": "mistake",
   "zh": "错误",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/mɪstˈeɪk/"
  },
  {
   "en": "modest",
   "zh": "谦虚的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/mˈɒdəst/"
  },
  {
   "en": "negotiate",
   "zh": "谈判",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/nɪɡˈəʊʃɪˌeɪt/"
  },
  {
   "en": "negotiation",
   "zh": "谈判",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/nɪɡˈəʊʃɪˈeɪʃən/"
  },
  {
   "en": "numerous",
   "zh": "众多的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/njˈuːməɹəs/"
  },
  {
   "en": "offend",
   "zh": "冒犯",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/əfˈɛnd/"
  },
  {
   "en": "operate",
   "zh": "操作，手术",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ˈɒpəɹˌeɪt/"
  },
  {
   "en": "oppose",
   "zh": "反对",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/əpˈəʊz/"
  },
  {
   "en": "option",
   "zh": "选择",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ˈɒpʃən/"
  },
  {
   "en": "origin",
   "zh": "起源",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ˈɒɹɪdʒˌɪn/"
  },
  {
   "en": "outstanding",
   "zh": "杰出的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/aʊtstˈændɪŋ/"
  },
  {
   "en": "overall",
   "zh": "整体的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ˈoʊvɝˌɔɫ/"
  },
  {
   "en": "parallel",
   "zh": "平行的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/pˈæɹəlˌɛl/"
  },
  {
   "en": "perceive",
   "zh": "察觉",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/pəsˈiːv/"
  },
  {
   "en": "pitch",
   "zh": "音高，投掷",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/pˈɪtʃ/"
  },
  {
   "en": "powerful",
   "zh": "强大的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/pˈaʊəfəl/"
  },
  {
   "en": "preferable",
   "zh": "更可取的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/pɹɪfˈɜːɹəbəl/"
  },
  {
   "en": "prevail",
   "zh": "盛行",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/pɹɪvˈeɪl/"
  },
  {
   "en": "prior",
   "zh": "先前的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/pɹˈaɪə/"
  },
  {
   "en": "prohibit",
   "zh": "禁止",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/pɹəhˈɪbɪt/"
  },
  {
   "en": "rank",
   "zh": "排名",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹˈæŋk/"
  },
  {
   "en": "reaction",
   "zh": "反应",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹɪˈækʃən/"
  },
  {
   "en": "regular",
   "zh": "定期的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹˈɛɡjuːlə/"
  },
  {
   "en": "relief",
   "zh": "宽慰，救济",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹɪlˈiːf/"
  },
  {
   "en": "remedy",
   "zh": "补救",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹˈɛmədˌi/"
  },
  {
   "en": "rescue",
   "zh": "救援",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹˈɛskjuː/"
  },
  {
   "en": "response",
   "zh": "回应",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹɪspˈɒns/"
  },
  {
   "en": "reverse",
   "zh": "反转",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹɪvˈɜːs/"
  },
  {
   "en": "revise",
   "zh": "修订",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹɪvˈaɪz/"
  },
  {
   "en": "ribbon",
   "zh": "丝带",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/ɹˈɪbən/"
  },
  {
   "en": "schooling",
   "zh": "学校教育",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/skˈuːlɪŋ/"
  },
  {
   "en": "scope",
   "zh": "范围",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/skˈəʊp/"
  },
  {
   "en": "sensitive",
   "zh": "敏感的",
-  "group": "Group 14"
+  "group": "Group 14",
+  "ipa": "/sˈɛnsɪtˌɪv/"
  },
  {
   "en": "shrink",
   "zh": "收缩",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/ʃɹˈɪŋk/"
  },
  {
   "en": "sight",
   "zh": "视力，景象",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/sˈaɪt/"
  },
  {
   "en": "smooth",
   "zh": "光滑的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/smˈuːð/"
  },
  {
   "en": "solid",
   "zh": "固体的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/sˈɒlɪd/"
  },
  {
   "en": "splendid",
   "zh": "壮观的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/splˈɛndɪd/"
  },
  {
   "en": "spoil",
   "zh": "破坏，宠坏",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/spˈɔɪl/"
  },
  {
   "en": "squeeze",
   "zh": "挤压",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/skwˈiːz/"
  },
  {
   "en": "stainless",
   "zh": "不锈的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/stˈeɪnləs/"
  },
  {
   "en": "statistic",
   "zh": "统计数据",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/stətˈɪstɪk/"
  },
  {
   "en": "status",
   "zh": "地位",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/stˈeɪtəs/"
  },
  {
   "en": "suffering",
   "zh": "痛苦",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/sˈʌfəɹɪŋ/"
  },
  {
   "en": "suit",
   "zh": "适合，西装",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/sˈuːt/"
  },
  {
   "en": "suppose",
   "zh": "假设",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/sʌpˈəʊz/"
  },
  {
   "en": "survivor",
   "zh": "幸存者",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/səvˈaɪvə/"
  },
  {
   "en": "tie",
   "zh": "领带，捆绑",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/tˈaɪ/"
  },
  {
   "en": "trace",
   "zh": "追踪，痕迹",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/tɹˈeɪs/"
  },
  {
   "en": "track",
   "zh": "轨道，追踪",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/tɹˈæk/"
  },
  {
   "en": "transmit",
   "zh": "传输",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/tɹænsmˈɪt/"
  },
  {
   "en": "uniform",
   "zh": "制服，一致的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/jˈuːnɪfˌɔːm/"
  },
  {
   "en": "urge",
   "zh": "催促",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/ˈɜːdʒ/"
  },
  {
   "en": "vary",
   "zh": "变化",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/vˈeəɹi/"
  },
  {
   "en": "withdraw",
   "zh": "撤回",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/wɪðdɹˈɔː/"
  },
  {
   "en": "workforce",
   "zh": "劳动力",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/wˈɜːkfɔːs/"
  },
  {
   "en": "workplace",
   "zh": "工作场所",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/wˈɜːkpleɪs/"
  },
  {
   "en": "absolute",
   "zh": "绝对的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/ˈæbsəlˌuːt/"
  },
  {
   "en": "accompany",
   "zh": "陪伴",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/əkˈʌmpəni/"
  },
  {
   "en": "accordance",
   "zh": "一致",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/əkˈɔːdəns/"
  },
  {
   "en": "accurate",
   "zh": "准确的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/ˈækjʊɹət/"
  },
  {
   "en": "accuse",
   "zh": "指责",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/əkjˈuːz/"
  },
  {
   "en": "advanced",
   "zh": "高级的，先进的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/ədvˈænst/"
  },
  {
   "en": "advisable",
   "zh": "明智的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/ədvˈaɪzəbəl/"
  },
  {
   "en": "allowance",
   "zh": "津贴",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/əlˈaʊəns/"
  },
  {
   "en": "alternative",
   "zh": "替代的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/ɔːltˈɜːnətˌɪv/"
  },
  {
   "en": "ambassador",
   "zh": "大使",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/əmbˈæsədə/"
  },
  {
   "en": "anxious",
   "zh": "焦虑的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/ˈæŋʃəs/"
  },
  {
   "en": "applicable",
   "zh": "适用的",
-  "group": "Group 15"
+  "group": "Group 15",
+  "ipa": "/əplˈɪkəbəl/"
  },
  {
   "en": "arrest",
   "zh": "逮捕",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/əɹˈɛst/"
  },
  {
   "en": "artificial",
   "zh": "人造的",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/ˌɑːtɪfˈɪʃəl/"
  },
  {
   "en": "assemble",
   "zh": "集合",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/əsˈɛmbəl/"
  },
  {
   "en": "assign",
   "zh": "分配",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/əsˈaɪn/"
  },
  {
   "en": "assure",
   "zh": "保证",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/əʃjˈɔː/"
  },
  {
   "en": "automobile",
   "zh": "汽车",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/ˈɔːtəməbˌiəl/"
  },
  {
   "en": "bankrupt",
   "zh": "破产的",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bˈæŋkɹʌpt/"
  },
  {
   "en": "bare",
   "zh": "赤裸的",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bˈeə/"
  },
  {
   "en": "barrel",
   "zh": "桶",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bˈæɹəl/"
  },
  {
   "en": "battery",
   "zh": "电池",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bˈætəɹi/"
  },
  {
   "en": "best-seller",
   "zh": "畅销书",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bˈɛst/ /sˈɛlə/"
  },
  {
   "en": "bid",
   "zh": "投标，出价",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bˈɪd/"
  },
  {
   "en": "blank",
   "zh": "空白",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/blˈæŋk/"
  },
  {
   "en": "bloodshed",
   "zh": "流血",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/blˈʌdʃɛd/"
  },
  {
   "en": "bother",
   "zh": "打扰",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bˈɒðə/"
  },
  {
   "en": "bound",
   "zh": "范围，必定",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bˈaʊnd/"
  },
  {
   "en": "brand",
   "zh": "品牌",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bɹˈænd/"
  },
  {
   "en": "breed",
   "zh": "繁殖",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bɹˈiːd/"
  },
  {
   "en": "broaden",
   "zh": "拓宽",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/bɹˈɔːdən/"
  },
  {
   "en": "capacity",
   "zh": "容量，能力",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kəpˈæsɪti/"
  },
  {
   "en": "champagne",
   "zh": "香槟",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/ʃæmpˈeɪn/"
  },
  {
   "en": "characteristic",
   "zh": "特征",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kˌæɹɪktəɹˈɪstɪk/"
  },
  {
   "en": "charm",
   "zh": "魅力",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/tʃˈɑːm/"
  },
  {
   "en": "childlike",
   "zh": "孩子般的",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/tʃˈaɪldlaɪk/"
  },
  {
   "en": "circular",
   "zh": "圆形的",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/sˈɜːkjʊlə/"
  },
  {
   "en": "clash",
   "zh": "冲突",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/klˈæʃ/"
  },
  {
   "en": "client",
   "zh": "客户",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/klˈaɪənt/"
  },
  {
   "en": "Coca-Cola",
   "zh": "可口可乐",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kˈəʊkə/ /kˈəʊlə/"
  },
  {
   "en": "code",
   "zh": "代码，密码",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kˈəʊd/"
  },
  {
   "en": "comparison",
   "zh": "比较",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kəmpˈæɹɪsən/"
  },
  {
   "en": "component",
   "zh": "成分",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kəmpˈəʊnənt/"
  },
  {
   "en": "concede",
   "zh": "承认，让步",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kənsˈiːd/"
  },
  {
   "en": "concerning",
   "zh": "关于",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kənsˈɜːnɪŋ/"
  },
  {
   "en": "confine",
   "zh": "限制",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kənˈfaɪn/"
  },
  {
   "en": "considerate",
   "zh": "体贴的",
-  "group": "Group 16"
+  "group": "Group 16",
+  "ipa": "/kənsˈɪdəɹət/"
  },
  {
   "en": "cooperate",
   "zh": "合作",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/kəʊˈɒpəɹˌeɪt/"
  },
  {
   "en": "corresponding",
   "zh": "相应的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/kˌɒɹɪspˈɒndɪŋ/"
  },
  {
   "en": "crude",
   "zh": "粗糙的，原油的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/kɹˈuːd/"
  },
  {
   "en": "crush",
   "zh": "压碎",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/kɹˈʌʃ/"
  },
  {
   "en": "deception",
   "zh": "欺骗",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dɪsˈɛpʃən/"
  },
  {
   "en": "deed",
   "zh": "行为",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dˈiːd/"
  },
  {
   "en": "deliberate",
   "zh": "故意的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dɪˈɫɪbɝˌeɪt/"
  },
  {
   "en": "delightful",
   "zh": "令人愉快的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dɪlˈaɪtfəl/"
  },
  {
   "en": "dim",
   "zh": "昏暗的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dˈɪm/"
  },
  {
   "en": "diplomatic",
   "zh": "外交的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dˌɪpləmˈætɪk/"
  },
  {
   "en": "discount",
   "zh": "折扣",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ˈdɪskaʊnt/"
  },
  {
   "en": "dispose",
   "zh": "处置",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dɪspˈəʊz/"
  },
  {
   "en": "distinctive",
   "zh": "独特的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dɪstˈɪŋktɪv/"
  },
  {
   "en": "driving-licence",
   "zh": "驾照",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dɹˈaɪvɪŋ/ /lˈaɪsəns/"
  },
  {
   "en": "driver's licence",
   "zh": "驾照",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dɹˈaɪvə/ /ˈɛs/ /lˈaɪsəns/"
  },
  {
   "en": "dropout",
   "zh": "辍学者",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dɹˈɒpaʊt/"
  },
  {
   "en": "emit",
   "zh": "发出",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ɪmˈɪt/"
  },
  {
   "en": "engagement",
   "zh": "订婚，约定",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ɛnɡˈeɪdʒmənt/"
  },
  {
   "en": "excellence",
   "zh": "卓越",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ˈɛksələns/"
  },
  {
   "en": "except",
   "zh": "除...之外",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ɛksˈɛpt/"
  },
  {
   "en": "excess",
   "zh": "过度",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ˈɛkˌsɛs/"
  },
  {
   "en": "exclaim",
   "zh": "惊叹",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ɛksklˈeɪm/"
  },
  {
   "en": "exclusive",
   "zh": "独家的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ɛksklˈuːsɪv/"
  },
  {
   "en": "explanation",
   "zh": "解释",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ɛksplənˈeɪʃən/"
  },
  {
   "en": "extensive",
   "zh": "广泛的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ɛkstˈɛnsɪv/"
  },
  {
   "en": "facial",
   "zh": "面部的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/fˈeɪʃəl/"
  },
  {
   "en": "faithful",
   "zh": "忠诚的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/fˈeɪθfəl/"
  },
  {
   "en": "fame",
   "zh": "名声",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/fˈeɪm/"
  },
  {
   "en": "flexibility",
   "zh": "灵活性",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/flˌɛksɪbˈɪlɪti/"
  },
  {
   "en": "fresh",
   "zh": "新鲜的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/fɹˈɛʃ/"
  },
  {
   "en": "fruitful",
   "zh": "富有成效的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/fɹˈuːtfəl/"
  },
  {
   "en": "frustrate",
   "zh": "使沮丧",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/fɹʌstɹˈeɪt/"
  },
  {
   "en": "fulfil(l)",
   "zh": "履行，满足",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/fʊlfˈɪl/ /ˈɛl/"
  },
  {
   "en": "furnish",
   "zh": "供应，布置",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/fˈɜːnɪʃ/"
  },
  {
   "en": "gender",
   "zh": "性别",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/dʒˈɛndə/"
  },
  {
   "en": "grasp",
   "zh": "抓住，理解",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ɡɹˈɑːsp/"
  },
  {
   "en": "guilty",
   "zh": "有罪的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ɡˈɪlti/"
  },
  {
   "en": "horizon",
   "zh": "地平线",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/həɹˈaɪzən/"
  },
  {
   "en": "iceberg",
   "zh": "冰山",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ˈaɪsbɜːɡ/"
  },
  {
   "en": "identical",
   "zh": "完全相同的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/aɪdˈɛntɪkəl/"
  },
  {
   "en": "idle",
   "zh": "空闲的",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ˈaɪdəl/"
  },
  {
   "en": "immigrant",
   "zh": "移民",
-  "group": "Group 17"
+  "group": "Group 17",
+  "ipa": "/ˈɪmɪɡɹənt/"
  },
  {
   "en": "implement",
   "zh": "实施，工具",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˈɪmpɫəmənt/"
  },
  {
   "en": "imply",
   "zh": "暗示",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ɪmplˈaɪ/"
  },
  {
   "en": "incline",
   "zh": "倾向",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˈɪnkɫaɪn/"
  },
  {
   "en": "influential",
   "zh": "有影响力的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˌɪnfluːˈɛnʃəl/"
  },
  {
   "en": "inherit",
   "zh": "继承",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ɪnhˈɛɹɪt/"
  },
  {
   "en": "initiative",
   "zh": "主动性，倡议",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ɪnˈɪʃiətˌɪv/"
  },
  {
   "en": "inquiry",
   "zh": "询问",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ɪnkwˈaɪəɹi/"
  },
  {
   "en": "intensive",
   "zh": "密集的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ɪntˈɛnsɪv/"
  },
  {
   "en": "Latin",
   "zh": "拉丁语",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˈɫætən/"
  },
  {
   "en": "leak",
   "zh": "泄漏",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/lˈiːk/"
  },
  {
   "en": "length",
   "zh": "长度",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/lˈɛŋθ/"
  },
  {
   "en": "load",
   "zh": "负载",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/lˈəʊd/"
  },
  {
   "en": "logo",
   "zh": "标志",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/lˈəʊɡəʊ/"
  },
  {
   "en": "lonely",
   "zh": "孤独的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/lˈəʊnli/"
  },
  {
   "en": "loosen",
   "zh": "放松",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/lˈuːsən/"
  },
  {
   "en": "middle-class",
   "zh": "中产阶级",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/mˈɪdəl/ /klˈɑːs/"
  },
  {
   "en": "mobile",
   "zh": "移动的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˈmoʊbəɫ/"
  },
  {
   "en": "naked",
   "zh": "裸体的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/nˈeɪkɪd/"
  },
  {
   "en": "observation",
   "zh": "观察",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ɒbzəvˈeɪʃən/"
  },
  {
   "en": "obstacle",
   "zh": "障碍",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˈɒbstəkəl/"
  },
  {
   "en": "occupy",
   "zh": "占据",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˈɒkjʊpˌaɪ/"
  },
  {
   "en": "opposition",
   "zh": "反对",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˌɒpəzˈɪʃən/"
  },
  {
   "en": "optimistic",
   "zh": "乐观的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˌɒptɪmˈɪstɪk/"
  },
  {
   "en": "optional",
   "zh": "可选的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˈɒpʃənəl/"
  },
  {
   "en": "owing",
   "zh": "由于",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ˈəʊɪŋ/"
  },
  {
   "en": "part-time",
   "zh": "兼职的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pˈɑːt/ /tˈaɪm/"
  },
  {
   "en": "penalty",
   "zh": "惩罚",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pˈɛnəlti/"
  },
  {
   "en": "perspective",
   "zh": "视角",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pəspˈɛktɪv/"
  },
  {
   "en": "postpone",
   "zh": "推迟",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pəʊstpˈəʊn/"
  },
  {
   "en": "precaution",
   "zh": "预防措施",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pɹɪkˈɔːʃən/"
  },
  {
   "en": "probable",
   "zh": "可能的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pɹˈɒbəbəl/"
  },
  {
   "en": "proceed",
   "zh": "继续进行",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pɹəsˈiːd/"
  },
  {
   "en": "proportion",
   "zh": "比例",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pɹəpˈɔːʃən/"
  },
  {
   "en": "proposal",
   "zh": "提议",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pɹəpˈəʊzəl/"
  },
  {
   "en": "propose",
   "zh": "提议",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pɹəpˈəʊz/"
  },
  {
   "en": "provided",
   "zh": "假如",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pɹəvˈaɪdɪd/"
  },
  {
   "en": "pure",
   "zh": "纯净的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/pjˈɔː/"
  },
  {
   "en": "quantity",
   "zh": "数量",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/kwˈɒntɪti/"
  },
  {
   "en": "ready",
   "zh": "准备好的",
-  "group": "Group 18"
+  "group": "Group 18",
+  "ipa": "/ɹˈɛdi/"
  },
  {
   "en": "registration",
   "zh": "登记",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ɹˌɛdʒɪstɹˈeɪʃən/"
  },
  {
   "en": "reinforce",
   "zh": "加强",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ɹˌiːɪnfˈɔːs/"
  },
  {
   "en": "relation",
   "zh": "关系",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ɹɪlˈeɪʃən/"
  },
  {
   "en": "render",
   "zh": "提供，使成为",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ɹˈɛndə/"
  },
  {
   "en": "resemble",
   "zh": "相似",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ɹɪsˈɛmbəl/"
  },
  {
   "en": "restrain",
   "zh": "抑制",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ɹɪstɹˈeɪn/"
  },
  {
   "en": "risky",
   "zh": "有风险的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ɹˈɪski/"
  },
  {
   "en": "rush",
   "zh": "匆忙",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ɹˈʌʃ/"
  },
  {
   "en": "scan",
   "zh": "扫描",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/skˈæn/"
  },
  {
   "en": "separate",
   "zh": "分开",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ˈsɛpɝˌeɪt/"
  },
  {
   "en": "skim",
   "zh": "略读，撇去",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/skˈɪm/"
  },
  {
   "en": "soft drink",
   "zh": "软饮料",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/sˈɒft/ /dɹˈɪŋk/"
  },
  {
   "en": "spare",
   "zh": "空闲的，备用",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/spˈeə/"
  },
  {
   "en": "spite",
   "zh": "恶意",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/spˈaɪt/"
  },
  {
   "en": "split",
   "zh": "分裂",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/splˈɪt/"
  },
  {
   "en": "spur",
   "zh": "刺激，马刺",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/spˈɜː/"
  },
  {
   "en": "stable",
   "zh": "稳定的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/stˈeɪbəl/"
  },
  {
   "en": "substitute",
   "zh": "替代品",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/sˈʌbstɪtjˌuːt/"
  },
  {
   "en": "supreme",
   "zh": "至高的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/suːpɹˈiːm/"
  },
  {
   "en": "swallow",
   "zh": "吞咽",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/swˈɒləʊ/"
  },
  {
   "en": "swear",
   "zh": "发誓，咒骂",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/swˈeə/"
  },
  {
   "en": "tame",
   "zh": "驯服的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/tˈeɪm/"
  },
  {
   "en": "tear",
   "zh": "眼泪，撕裂",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ˈtɛɹ/"
  },
  {
   "en": "tender",
   "zh": "温柔的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/tˈɛndə/"
  },
  {
   "en": "tense",
   "zh": "紧张的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/tˈɛns/"
  },
  {
   "en": "tight",
   "zh": "紧的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/tˈaɪt/"
  },
  {
   "en": "tolerate",
   "zh": "容忍",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/tˈɒləɹˌeɪt/"
  },
  {
   "en": "transport",
   "zh": "运输",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/ˈtɹænspɔɹt/"
  },
  {
   "en": "trap",
   "zh": "陷阱",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/tɹˈæp/"
  },
  {
   "en": "trick",
   "zh": "把戏",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/tɹˈɪk/"
  },
  {
   "en": "vacant",
   "zh": "空的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/vˈeɪkənt/"
  },
  {
   "en": "vain",
   "zh": "徒劳的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/vˈeɪn/"
  },
  {
   "en": "violent",
   "zh": "暴力的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/vˈaɪələnt/"
  },
  {
   "en": "weaken",
   "zh": "削弱",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/wˈiːkən/"
  },
  {
   "en": "worthy",
   "zh": "值得的",
-  "group": "Group 19"
+  "group": "Group 19",
+  "ipa": "/wˈɜːði/"
  },
  {
   "en": "above all",
   "zh": "首先",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/əbˈʌv/ /ˈɔːl/"
  },
  {
   "en": "after all",
   "zh": "毕竟",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈɑːftə/ /ˈɔːl/"
  },
  {
   "en": "all but",
   "zh": "几乎",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈɔːl/ /bˈʌt/"
  },
  {
   "en": "as for/to",
   "zh": "至于",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈæz/ /fˈɔː/ /tˈuː/"
  },
  {
   "en": "as it were",
   "zh": "可以说",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈæz/ /ˈɪt/ /wˈɜː/"
  },
  {
   "en": "break off",
   "zh": "中断",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bɹˈeɪk/ /ˈɒf/"
  },
  {
   "en": "break out",
   "zh": "爆发",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bɹˈeɪk/ /ˈaʊt/"
  },
  {
   "en": "break down",
   "zh": "故障，崩溃",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bɹˈeɪk/ /dˈaʊn/"
  },
  {
   "en": "break through",
   "zh": "突破",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bɹˈeɪk/ /θɹˈuː/"
  },
  {
   "en": "bring off",
   "zh": "成功完成",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bɹˈɪŋ/ /ˈɒf/"
  },
  {
   "en": "bring down",
   "zh": "降低",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bɹˈɪŋ/ /dˈaʊn/"
  },
  {
   "en": "bring forth",
   "zh": "产生",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bɹˈɪŋ/ /fˈɔːθ/"
  },
  {
   "en": "but for",
   "zh": "要不是",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bˈʌt/ /fˈɔː/"
  },
  {
   "en": "anything but",
   "zh": "绝不是",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈɛnɪθˌɪŋ/ /bˈʌt/"
  },
  {
   "en": "call for",
   "zh": "要求，需要",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈɔːl/ /fˈɔː/"
  },
  {
   "en": "call off",
   "zh": "取消",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈɔːl/ /ˈɒf/"
  },
  {
   "en": "call on/upon (sb. to do)",
   "zh": "拜访，号召",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈɔːl/ /ˈɒn/ /əpˈɒn/ /tˈuː/ /ˈdu/"
  },
  {
   "en": "call up",
   "zh": "打电话，使想起",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈɔːl/ /ˈʌp/"
  },
  {
   "en": "carry on",
   "zh": "继续",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈæɹi/ /ˈɒn/"
  },
  {
   "en": "carry out",
   "zh": "执行",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈæɹi/ /ˈaʊt/"
  },
  {
   "en": "carry forward",
   "zh": "发扬",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈæɹi/ /fˈɔːwəd/"
  },
  {
   "en": "carry off",
   "zh": "成功完成",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈæɹi/ /ˈɒf/"
  },
  {
   "en": "come up with",
   "zh": "想出",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌm/ /ˈʌp/ /wˈɪð/"
  },
  {
   "en": "come about",
   "zh": "发生",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌm/ /əbˈaʊt/"
  },
  {
   "en": "come off",
   "zh": "成功/脱落",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌm/ /ˈɒf/"
  },
  {
   "en": "come up against",
   "zh": "遭遇",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌm/ /ˈʌp/ /əɡˈɛnst/"
  },
  {
   "en": "come across",
   "zh": "偶然遇到",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌm/ /əkɹˈɒs/"
  },
  {
   "en": "come through",
   "zh": "安然度过",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌm/ /θɹˈuː/"
  },
  {
   "en": "cut off",
   "zh": "切断",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌt/ /ˈɒf/"
  },
  {
   "en": "cut up",
   "zh": "切碎",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌt/ /ˈʌp/"
  },
  {
   "en": "cut down",
   "zh": "削减",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌt/ /dˈaʊn/"
  },
  {
   "en": "cut short",
   "zh": "缩短",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/kˈʌt/ /ʃˈɔːt/"
  },
  {
   "en": "draw up",
   "zh": "起草/停住",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/dɹˈɔː/ /ˈʌp/"
  },
  {
   "en": "take effect",
   "zh": "生效",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/tˈeɪk/ /ɪfˈɛkt/"
  },
  {
   "en": "bring/carry/put into effect",
   "zh": "实施",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bɹˈɪŋ/ /kˈæɹi/ /ˈpʊt/ /ˈɪntʊ/ /ɪfˈɛkt/"
  },
  {
   "en": "in the face",
   "zh": "面对",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈɪn/ /ðə/ /fˈeɪs/"
  },
  {
   "en": "fall back on",
   "zh": "依靠",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/fˈɔːl/ /bˈæk/ /ˈɒn/"
  },
  {
   "en": "fall for",
   "zh": "爱上/受骗",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/fˈɔːl/ /fˈɔː/"
  },
  {
   "en": "fall in with",
   "zh": "同意/结交",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/fˈɔːl/ /ˈɪn/ /wˈɪð/"
  },
  {
   "en": "fall through",
   "zh": "失败/落空",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/fˈɔːl/ /θɹˈuː/"
  },
  {
   "en": "as far as",
   "zh": "至于/远到",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈæz/ /fˈɑː/ /ˈæz/"
  },
  {
   "en": "by far",
   "zh": "到目前为止",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/bˈaɪ/ /fˈɑː/"
  },
  {
   "en": "get off",
   "zh": "下车/逃脱",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈɛt/ /ˈɒf/"
  },
  {
   "en": "get across",
   "zh": "使被理解",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈɛt/ /əkɹˈɒs/"
  },
  {
   "en": "get around/round to",
   "zh": "抽出时间做",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈɛt/ /əɹˈaʊnd/ /ɹˈaʊnd/ /tˈuː/"
  },
  {
   "en": "get along",
   "zh": "相处/进展",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈɛt/ /əlˈɒŋ/"
  },
  {
   "en": "get down",
   "zh": "下来/写下",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈɛt/ /dˈaʊn/"
  },
  {
   "en": "get on",
   "zh": "上车/进展",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈɛt/ /ˈɒn/"
  },
  {
   "en": "get over",
   "zh": "克服",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈɛt/ /ˈəʊvə/"
  },
  {
   "en": "get to",
   "zh": "到达",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈɛt/ /tˈuː/"
  },
  {
   "en": "go in for",
   "zh": "从事/爱好",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈəʊ/ /ˈɪn/ /fˈɔː/"
  },
  {
   "en": "go into",
   "zh": "进入/调查",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈəʊ/ /ˈɪntʊ/"
  },
  {
   "en": "go off",
   "zh": "爆炸/离开",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈəʊ/ /ˈɒf/"
  },
  {
   "en": "go after",
   "zh": "追求",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈəʊ/ /ˈɑːftə/"
  },
  {
   "en": "go by",
   "zh": "经过/遵循",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈəʊ/ /bˈaɪ/"
  },
  {
   "en": "go over",
   "zh": "复习/检查",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈəʊ/ /ˈəʊvə/"
  },
  {
   "en": "go on",
   "zh": "继续",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈəʊ/ /ˈɒn/"
  },
  {
   "en": "go along",
   "zh": "进行/同意",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈəʊ/ /əlˈɒŋ/"
  },
  {
   "en": "go through",
   "zh": "经历/仔细检查",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ɡˈəʊ/ /θɹˈuː/"
  },
  {
   "en": "pull through",
   "zh": "度过难关",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/pˈʊl/ /θɹˈuː/"
  },
  {
   "en": "pull up",
   "zh": "停下",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/pˈʊl/ /ˈʌp/"
  },
  {
   "en": "put up with",
   "zh": "忍受",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈpʊt/ /ˈʌp/ /wˈɪð/"
  },
  {
   "en": "put forward",
   "zh": "提出",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈpʊt/ /fˈɔːwəd/"
  },
  {
   "en": "put away",
   "zh": "收好",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈpʊt/ /əwˈeɪ/"
  },
  {
   "en": "put off",
   "zh": "推迟",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈpʊt/ /ˈɒf/"
  },
  {
   "en": "put up",
   "zh": "建造/举起",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈpʊt/ /ˈʌp/"
  },
  {
   "en": "put through",
   "zh": "接通电话",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈpʊt/ /θɹˈuː/"
  },
  {
   "en": "put down",
   "zh": "放下/记下",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈpʊt/ /dˈaʊn/"
  },
  {
   "en": "put out",
   "zh": "扑灭/伸出",
-  "group": "Group 20"
+  "group": "Group 20",
+  "ipa": "/ˈpʊt/ /ˈaʊt/"
  },
  {
   "en": "hand over",
   "zh": "移交",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈænd/ /ˈəʊvə/"
  },
  {
   "en": "by hand",
   "zh": "手工",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/bˈaɪ/ /hˈænd/"
  },
  {
   "en": "hand down",
   "zh": "传下来",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈænd/ /dˈaʊn/"
  },
  {
   "en": "hang on to",
   "zh": "坚持/紧紧抓住",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈæŋ/ /ˈɒn/ /tˈuː/"
  },
  {
   "en": "hang up",
   "zh": "挂断电话",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈæŋ/ /ˈʌp/"
  },
  {
   "en": "hang about/around",
   "zh": "闲逛",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈæŋ/ /əbˈaʊt/ /əɹˈaʊnd/"
  },
  {
   "en": "at heart",
   "zh": "在内心",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ˈæt/ /hˈɑːt/"
  },
  {
   "en": "lose heart",
   "zh": "灰心",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/lˈuːz/ /hˈɑːt/"
  },
  {
   "en": "hold up",
   "zh": "举起/支撑",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈəʊld/ /ˈʌp/"
  },
  {
   "en": "hold back",
   "zh": "阻止/隐瞒",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈəʊld/ /bˈæk/"
  },
  {
   "en": "hold on to/onto",
   "zh": "坚持/抓住",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈəʊld/ /ˈɒn/ /tˈuː/ /ˈɒntʊ/"
  },
  {
   "en": "hold off",
   "zh": "推迟/抵挡",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈəʊld/ /ˈɒf/"
  },
  {
   "en": "hold to",
   "zh": "坚持",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/hˈəʊld/ /tˈuː/"
  },
  {
   "en": "keep to",
   "zh": "遵守",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/kˈiːp/ /tˈuː/"
  },
  {
   "en": "keep up with",
   "zh": "跟上",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/kˈiːp/ /ˈʌp/ /wˈɪð/"
  },
  {
   "en": "keep off",
   "zh": "远离",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/kˈiːp/ /ˈɒf/"
  },
  {
   "en": "live up to",
   "zh": "不辜负",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ˈɫaɪv/ /ˈʌp/ /tˈuː/"
  },
  {
   "en": "live through",
   "zh": "度过",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ˈɫaɪv/ /θɹˈuː/"
  },
  {
   "en": "live with",
   "zh": "忍受/与...同住",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ˈɫaɪv/ /wˈɪð/"
  },
  {
   "en": "look into",
   "zh": "调查",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/lˈʊk/ /ˈɪntʊ/"
  },
  {
   "en": "look on",
   "zh": "旁观",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/lˈʊk/ /ˈɒn/"
  },
  {
   "en": "look in",
   "zh": "顺便拜访",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/lˈʊk/ /ˈɪn/"
  },
  {
   "en": "look over",
   "zh": "检查",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/lˈʊk/ /ˈəʊvə/"
  },
  {
   "en": "look through",
   "zh": "浏览/看穿",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/lˈʊk/ /θɹˈuː/"
  },
  {
   "en": "make out",
   "zh": "辨认出/理解",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/mˈeɪk/ /ˈaʊt/"
  },
  {
   "en": "make up for",
   "zh": "弥补",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/mˈeɪk/ /ˈʌp/ /fˈɔː/"
  },
  {
   "en": "make up",
   "zh": "组成/编造/化妆",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/mˈeɪk/ /ˈʌp/"
  },
  {
   "en": "make for",
   "zh": "走向/有助于",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/mˈeɪk/ /fˈɔː/"
  },
  {
   "en": "make it",
   "zh": "成功",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/mˈeɪk/ /ˈɪt/"
  },
  {
   "en": "take one's mind off sth.",
   "zh": "转移注意力",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/tˈeɪk/ /wˈɒn/ /ˈɛs/ /mˈaɪnd/ /ˈɒf/"
  },
  {
   "en": "make up one's mind",
   "zh": "下定决心",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/mˈeɪk/ /ˈʌp/ /wˈɒn/ /ˈɛs/ /mˈaɪnd/"
  },
  {
   "en": "change one's mind",
   "zh": "改变主意",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/tʃˈeɪndʒ/ /wˈɒn/ /ˈɛs/ /mˈaɪnd/"
  },
  {
   "en": "the moment (that)",
   "zh": "一...就",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ðə/ /mˈəʊmənt/ /ðˈæt/"
  },
  {
   "en": "at the moment",
   "zh": "此刻",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ˈæt/ /ðə/ /mˈəʊmənt/"
  },
  {
   "en": "for the moment",
   "zh": "暂时",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/fˈɔː/ /ðə/ /mˈəʊmənt/"
  },
  {
   "en": "in a moment",
   "zh": "立刻",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ˈɪn/ /ˈeɪ/ /mˈəʊmənt/"
  },
  {
   "en": "more than",
   "zh": "超过",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/mˈɔː/ /ðˈən/"
  },
  {
   "en": "move on",
   "zh": "继续前进",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/mˈuːv/ /ˈɒn/"
  },
  {
   "en": "move in on",
   "zh": "向...逼近",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/mˈuːv/ /ˈɪn/ /ˈɒn/"
  },
  {
   "en": "take part (in)",
   "zh": "参加",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/tˈeɪk/ /pˈɑːt/ /ˈɪn/"
  },
  {
   "en": "play a part (in)",
   "zh": "起作用",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/plˈeɪ/ /ˈeɪ/ /pˈɑːt/ /ˈɪn/"
  },
  {
   "en": "for one's part",
   "zh": "就某人而言",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/fˈɔː/ /wˈɒn/ /ˈɛs/ /pˈɑːt/"
  },
  {
   "en": "in place of",
   "zh": "代替",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ˈɪn/ /plˈeɪs/ /ˈɒv/"
  },
  {
   "en": "out of place",
   "zh": "不合适",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ˈaʊt/ /ˈɒv/ /plˈeɪs/"
  },
  {
   "en": "take place",
   "zh": "发生",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/tˈeɪk/ /plˈeɪs/"
  },
  {
   "en": "take the place of",
   "zh": "代替",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/tˈeɪk/ /ðə/ /plˈeɪs/ /ˈɒv/"
  },
  {
   "en": "on the point of",
   "zh": "正要...的时候",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/ˈɒn/ /ðə/ /pˈɔɪnt/ /ˈɒv/"
  },
  {
   "en": "beside the point",
   "zh": "离题/不相关",
-  "group": "Group 21"
+  "group": "Group 21",
+  "ipa": "/bɪsˈaɪd/ /ðə/ /pˈɔɪnt/"
  },
  {
   "en": "run over",
   "zh": "碾过/复习",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/ɹˈʌn/ /ˈəʊvə/"
  },
  {
   "en": "run down",
   "zh": "撞倒/耗尽",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/ɹˈʌn/ /dˈaʊn/"
  },
  {
   "en": "run into",
   "zh": "撞上/偶遇",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/ɹˈʌn/ /ˈɪntʊ/"
  },
  {
   "en": "run through",
   "zh": "贯穿/浏览",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/ɹˈʌn/ /θɹˈuː/"
  },
  {
   "en": "see to (doing)",
   "zh": "负责/处理",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/sˈiː/ /tˈuː/ /dˈuːɪŋ/"
  },
  {
   "en": "see about (doing)",
   "zh": "考虑/安排",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/sˈiː/ /əbˈaʊt/ /dˈuːɪŋ/"
  },
  {
   "en": "seeing (that)",
   "zh": "鉴于/既然",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/sˈiːɪŋ/ /ðˈæt/"
  },
  {
   "en": "set about",
   "zh": "着手做",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/sˈɛt/ /əbˈaʊt/"
  },
  {
   "en": "set down",
   "zh": "记下",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/sˈɛt/ /dˈaʊn/"
  },
  {
   "en": "set forth",
   "zh": "阐述/出发",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/sˈɛt/ /fˈɔːθ/"
  },
  {
   "en": "set out",
   "zh": "出发/着手",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/sˈɛt/ /ˈaʊt/"
  },
  {
   "en": "set up",
   "zh": "建立",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/sˈɛt/ /ˈʌp/"
  },
  {
   "en": "stand for",
   "zh": "代表/容忍",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/stˈænd/ /fˈɔː/"
  },
  {
   "en": "stand up to",
   "zh": "勇敢面对/经得起",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/stˈænd/ /ˈʌp/ /tˈuː/"
  },
  {
   "en": "stand by",
   "zh": "支持/袖手旁观",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/stˈænd/ /bˈaɪ/"
  },
  {
   "en": "stand out",
   "zh": "突出",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/stˈænd/ /ˈaʊt/"
  },
  {
   "en": "take over",
   "zh": "接管",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈeɪk/ /ˈəʊvə/"
  },
  {
   "en": "take on",
   "zh": "承担/呈现",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈeɪk/ /ˈɒn/"
  },
  {
   "en": "take up",
   "zh": "占据/开始从事",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈeɪk/ /ˈʌp/"
  },
  {
   "en": "take in",
   "zh": "吸收/理解/欺骗",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈeɪk/ /ˈɪn/"
  },
  {
   "en": "take after",
   "zh": "长得像",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈeɪk/ /ˈɑːftə/"
  },
  {
   "en": "take off",
   "zh": "起飞/脱下",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈeɪk/ /ˈɒf/"
  },
  {
   "en": "take...for",
   "zh": "把...当做",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈeɪk/ /fˈɔː/"
  },
  {
   "en": "take to",
   "zh": "喜欢/开始从事",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈeɪk/ /tˈuː/"
  },
  {
   "en": "take away",
   "zh": "拿走",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈeɪk/ /əwˈeɪ/"
  },
  {
   "en": "turn out",
   "zh": "结果是/关掉",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈɜːn/ /ˈaʊt/"
  },
  {
   "en": "turn down",
   "zh": "拒绝/调低",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈɜːn/ /dˈaʊn/"
  },
  {
   "en": "turn up",
   "zh": "出现/调高",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈɜːn/ /ˈʌp/"
  },
  {
   "en": "turn to",
   "zh": "求助于/转向",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈɜːn/ /tˈuː/"
  },
  {
   "en": "in turn",
   "zh": "依次/反过来",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/ˈɪn/ /tˈɜːn/"
  },
  {
   "en": "turn in",
   "zh": "上交",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈɜːn/ /ˈɪn/"
  },
  {
   "en": "turn over",
   "zh": "翻身/移交",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/tˈɜːn/ /ˈəʊvə/"
  },
  {
   "en": "in no way",
   "zh": "绝不",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/ˈɪn/ /ˈnoʊ/ /wˈeɪ/"
  },
  {
   "en": "all the way",
   "zh": "一直/完全",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/ˈɔːl/ /ðə/ /wˈeɪ/"
  },
  {
   "en": "by the way",
   "zh": "顺便说一下",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/bˈaɪ/ /ðə/ /wˈeɪ/"
  },
  {
   "en": "by way of",
   "zh": "通过/经由",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/bˈaɪ/ /wˈeɪ/ /ˈɒv/"
  },
  {
   "en": "give way",
   "zh": "让路/屈服",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/ɡˈɪv/ /wˈeɪ/"
  },
  {
   "en": "work out",
   "zh": "解决/算出/锻炼",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/wˈɜːk/ /ˈaʊt/"
  },
  {
   "en": "out of work",
   "zh": "失业",
-  "group": "Group 22"
+  "group": "Group 22",
+  "ipa": "/ˈaʊt/ /ˈɒv/ /wˈɜːk/"
  },
  {
   "en": "abuse",
   "zh": "滥用，虐待",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əbˈjus/"
  },
  {
   "en": "accommodation",
   "zh": "住宿",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əkˌɒmədˈeɪʃən/"
  },
  {
   "en": "accord",
   "zh": "一致，给予",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əkˈɔːd/"
  },
  {
   "en": "accustomed",
   "zh": "习惯的",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əkˈʌstəmd/"
  },
  {
   "en": "actually",
   "zh": "实际上",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/ˈæktʃuːəli/"
  },
  {
   "en": "add",
   "zh": "添加",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/ˈæd/"
  },
  {
   "en": "affair",
   "zh": "事务",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əfˈeə/"
  },
  {
   "en": "affection",
   "zh": "喜爱",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əfˈɛkʃən/"
  },
  {
   "en": "alike",
   "zh": "相似的",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əlˈaɪk/"
  },
  {
   "en": "alliance",
   "zh": "联盟",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əlˈaɪəns/"
  },
  {
   "en": "apart",
   "zh": "分开",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əpˈɑːt/"
  },
  {
   "en": "apparent",
   "zh": "明显的",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əpˈæɹənt/"
  },
  {
   "en": "appealing",
   "zh": "吸引人的",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əpˈiːlɪŋ/"
  },
  {
   "en": "appetite",
   "zh": "食欲",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/ˈæpɪtˌaɪt/"
  },
  {
   "en": "applied",
   "zh": "应用的",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əplˈaɪd/"
  },
  {
   "en": "appoint",
   "zh": "任命",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əpˈɔɪnt/"
  },
  {
   "en": "appreciate",
   "zh": "感激，欣赏",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əpɹˈiːʃɪˌeɪt/"
  },
  {
   "en": "approximate",
   "zh": "大约的",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əˈpɹɑksəˌmeɪt/"
  },
  {
   "en": "ashamed",
   "zh": "羞愧的",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əʃˈeɪmd/"
  },
  {
   "en": "assembly",
   "zh": "集会",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əsˈɛmbli/"
  },
  {
   "en": "attain",
   "zh": "达到",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/ətˈeɪn/"
  },
  {
   "en": "await",
   "zh": "等待",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/əwˈeɪt/"
  },
  {
   "en": "awkward",
   "zh": "尴尬的",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/ˈɔːkwəd/"
  },
  {
   "en": "banner",
   "zh": "横幅",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/bˈænə/"
  },
  {
   "en": "barely",
   "zh": "几乎不",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/bˈeəli/"
  },
  {
   "en": "bearing",
   "zh": "举止，关系",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/bˈeəɹɪŋ/"
  },
  {
   "en": "beat",
   "zh": "打败，敲打",
-  "group": "Group 23"
+  "group": "Group 23",
+  "ipa": "/bˈiːt/"
  },
  {
   "en": "beggar",
   "zh": "乞丐",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bˈɛɡə/"
  },
  {
   "en": "belongings",
   "zh": "财物",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bɪlˈɒŋɪŋz/"
  },
  {
   "en": "beneath",
   "zh": "在...下方",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bɪnˈiːθ/"
  },
  {
   "en": "bet",
   "zh": "打赌",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bˈɛt/"
  },
  {
   "en": "bite",
   "zh": "咬",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bˈaɪt/"
  },
  {
   "en": "blast",
   "zh": "爆炸",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/blˈɑːst/"
  },
  {
   "en": "bloom",
   "zh": "开花",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/blˈuːm/"
  },
  {
   "en": "bore",
   "zh": "使厌烦",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bˈɔː/"
  },
  {
   "en": "bottom",
   "zh": "底部",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bˈɒtəm/"
  },
  {
   "en": "bridge",
   "zh": "桥",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bɹˈɪdʒ/"
  },
  {
   "en": "broadcast",
   "zh": "广播",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bɹˈɔːdkɑːst/"
  },
  {
   "en": "browse",
   "zh": "浏览",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bɹˈaʊz/"
  },
  {
   "en": "build",
   "zh": "建造",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bˈɪld/"
  },
  {
   "en": "bulk",
   "zh": "大部分",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bˈʌlk/"
  },
  {
   "en": "bump",
   "zh": "碰撞",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bˈʌmp/"
  },
  {
   "en": "bunch",
   "zh": "束，串",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/bˈʌntʃ/"
  },
  {
   "en": "calculate",
   "zh": "计算",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/kˈælkjʊlˌeɪt/"
  },
  {
   "en": "cancel",
   "zh": "取消",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/kˈænsəl/"
  },
  {
   "en": "capital",
   "zh": "首都，资本",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/kˈæpɪtəl/"
  },
  {
   "en": "career",
   "zh": "职业",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/kəɹˈiə/"
  },
  {
   "en": "careless",
   "zh": "粗心的",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/kˈeələs/"
  },
  {
   "en": "cause",
   "zh": "原因，引起",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/kˈɔːz/"
  },
  {
   "en": "cautious",
   "zh": "谨慎的",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/kˈɔːʃəs/"
  },
  {
   "en": "cease",
   "zh": "停止",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/sˈiːs/"
  },
  {
   "en": "ceiling",
   "zh": "天花板",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/sˈiːlɪŋ/"
  },
  {
   "en": "center/-tre",
   "zh": "中心",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/sˈɛntə/ /ˈtɹeɪ/"
  },
  {
   "en": "change",
   "zh": "改变",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/tʃˈeɪndʒ/"
  },
  {
   "en": "chaos",
   "zh": "混乱",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/kˈeɪɒs/"
  },
  {
   "en": "chaotic",
   "zh": "混乱的",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/keɪˈɒtɪk/"
  },
  {
   "en": "charter",
   "zh": "宪章，包租",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/tʃˈɑːtə/"
  },
  {
   "en": "circle",
   "zh": "圆圈",
-  "group": "Group 24"
+  "group": "Group 24",
+  "ipa": "/sˈɜːkəl/"
  },
  {
   "en": "cite",
   "zh": "引用",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/sˈaɪt/"
  },
  {
   "en": "civil",
   "zh": "公民的",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/sˈɪvəl/"
  },
  {
   "en": "classic",
   "zh": "经典的",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/klˈæsɪk/"
  },
  {
   "en": "classify",
   "zh": "分类",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/klˈæsɪfˌaɪ/"
  },
  {
   "en": "clause",
   "zh": "条款",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/klˈɔːz/"
  },
  {
   "en": "cliff",
   "zh": "悬崖",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/klˈɪf/"
  },
  {
   "en": "climate",
   "zh": "气候",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/klˈaɪmət/"
  },
  {
   "en": "clue",
   "zh": "线索",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/klˈuː/"
  },
  {
   "en": "coach",
   "zh": "教练，长途汽车",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kˈəʊtʃ/"
  },
  {
   "en": "comfortable",
   "zh": "舒适的",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kˈʌmftəbəl/"
  },
  {
   "en": "comment",
   "zh": "评论",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kˈɒmɛnt/"
  },
  {
   "en": "commerce",
   "zh": "商业",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kˈɒmɜːs/"
  },
  {
   "en": "commission",
   "zh": "委员会，佣金",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kəmˈɪʃən/"
  },
  {
   "en": "comparable",
   "zh": "可比较的",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kˈɒmpəɹəbəl/"
  },
  {
   "en": "comparative",
   "zh": "比较的",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kəmpˈæɹətˌɪv/"
  },
  {
   "en": "complain",
   "zh": "抱怨",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kəmplˈeɪn/"
  },
  {
   "en": "compress",
   "zh": "压缩",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/ˈkɑmpɹɛs/"
  },
  {
   "en": "comprise",
   "zh": "包含",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kəmpɹˈaɪz/"
  },
  {
   "en": "compromise",
   "zh": "妥协",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kˈɒmpɹəmˌaɪz/"
  },
  {
   "en": "conclude",
   "zh": "得出结论",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kənklˈuːd/"
  },
  {
   "en": "concrete",
   "zh": "混凝土，具体的",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kˈɒŋkɹiːt/"
  },
  {
   "en": "conduct",
   "zh": "行为，进行",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/ˈkɑndəkt/"
  },
  {
   "en": "confess",
   "zh": "承认",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kənfˈɛs/"
  },
  {
   "en": "confidence",
   "zh": "信心",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kˈɒnfɪdəns/"
  },
  {
   "en": "congress",
   "zh": "国会",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/ˈkɑŋɡɹəs/"
  },
  {
   "en": "conquer",
   "zh": "征服",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kˈɒnkə/"
  },
  {
   "en": "consent",
   "zh": "同意",
-  "group": "Group 25"
+  "group": "Group 25",
+  "ipa": "/kənsˈɛnt/"
  },
  {
   "en": "consequently",
   "zh": "因此",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈɒnsɪkwəntli/"
  },
  {
   "en": "conservative",
   "zh": "保守的",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kənsˈɜːvətˌɪv/"
  },
  {
   "en": "constitute",
   "zh": "构成",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈɒnstɪtjˌuːt/"
  },
  {
   "en": "construct",
   "zh": "建造",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/ˈkɑnstɹəkt/"
  },
  {
   "en": "contact",
   "zh": "联系",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/ˈkɑnˌtækt/"
  },
  {
   "en": "context",
   "zh": "上下文，背景",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈɒntɛkst/"
  },
  {
   "en": "contradiction",
   "zh": "矛盾",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˌɒntɹədˈɪkʃən/"
  },
  {
   "en": "convert",
   "zh": "转换",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/ˈkɑnvɝt/"
  },
  {
   "en": "convict",
   "zh": "定罪",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/ˈkɑnvɪkt/"
  },
  {
   "en": "correct",
   "zh": "正确的，纠正",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kəɹˈɛkt/"
  },
  {
   "en": "counter",
   "zh": "柜台，反对",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈaʊntə/"
  },
  {
   "en": "countryside",
   "zh": "乡村",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈʌntɹɪsˌaɪd/"
  },
  {
   "en": "county",
   "zh": "县",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈaʊnti/"
  },
  {
   "en": "court",
   "zh": "法庭，球场",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈɔːt/"
  },
  {
   "en": "craft",
   "zh": "工艺",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kɹˈɑːft/"
  },
  {
   "en": "creep",
   "zh": "爬行",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kɹˈiːp/"
  },
  {
   "en": "crew",
   "zh": "船员",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kɹˈuː/"
  },
  {
   "en": "crucial",
   "zh": "至关重要的",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kɹˈuːʃəl/"
  },
  {
   "en": "culture",
   "zh": "文化",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈʌltʃə/"
  },
  {
   "en": "curiosity",
   "zh": "好奇心",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kjˌʊɹɪˈɒsɪti/"
  },
  {
   "en": "current",
   "zh": "当前的，水流",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈʌɹənt/"
  },
  {
   "en": "curriculum",
   "zh": "课程",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kʌɹˈɪkjʊləm/"
  },
  {
   "en": "curse",
   "zh": "诅咒",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈɜːs/"
  },
  {
   "en": "curve",
   "zh": "曲线",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/kˈɜːv/"
  },
  {
   "en": "dark",
   "zh": "黑暗的",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/dˈɑːk/"
  },
  {
   "en": "dash",
   "zh": "猛冲，破折号",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/dˈæʃ/"
  },
  {
   "en": "decent",
   "zh": "体面的",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/dˈiːsənt/"
  },
  {
   "en": "declare",
   "zh": "宣布",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/dɪklˈeə/"
  },
  {
   "en": "decrease",
   "zh": "减少",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/ˈdiˌkɹis/"
  },
  {
   "en": "defect",
   "zh": "缺陷",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/ˈdifɛkt/"
  },
  {
   "en": "definite",
   "zh": "明确的",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/dˈɛfɪnət/"
  },
  {
   "en": "delegate",
   "zh": "代表",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/ˈdɛɫəˌɡeɪt/"
  },
  {
   "en": "delicate",
   "zh": "精致的，微妙的",
-  "group": "Group 26"
+  "group": "Group 26",
+  "ipa": "/dˈɛlɪkət/"
  },
  {
   "en": "democratic",
   "zh": "民主的",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˌɛməkɹˈætɪk/"
  },
  {
   "en": "density",
   "zh": "密度",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈɛnsɪti/"
  },
  {
   "en": "depart",
   "zh": "离开",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪpˈɑːt/"
  },
  {
   "en": "dependent",
   "zh": "依赖的",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪpˈɛndənt/"
  },
  {
   "en": "depress",
   "zh": "使沮丧",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪpɹˈɛs/"
  },
  {
   "en": "deputy",
   "zh": "副手",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈɛpjuːti/"
  },
  {
   "en": "deserve",
   "zh": "值得",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪzˈɜːv/"
  },
  {
   "en": "desperate",
   "zh": "绝望的",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈɛspəɹət/"
  },
  {
   "en": "despite",
   "zh": "尽管",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪspˈaɪt/"
  },
  {
   "en": "detail",
   "zh": "细节",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/ˈditeɪɫ/"
  },
  {
   "en": "determination",
   "zh": "决心",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪtˌɜːmɪnˈeɪʃən/"
  },
  {
   "en": "determine",
   "zh": "决定",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪtˈɜːmɪn/"
  },
  {
   "en": "device",
   "zh": "装置",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪvˈaɪs/"
  },
  {
   "en": "devise",
   "zh": "设计",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪvˈaɪz/"
  },
  {
   "en": "dial",
   "zh": "拨号",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈaɪəl/"
  },
  {
   "en": "dictate",
   "zh": "口述，命令",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/ˈdɪkˌteɪt/"
  },
  {
   "en": "diet",
   "zh": "饮食",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈaɪət/"
  },
  {
   "en": "difficulty",
   "zh": "困难",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈɪfɪkˌʌlti/"
  },
  {
   "en": "digest",
   "zh": "消化，摘要",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/ˈdaɪdʒɛst/"
  },
  {
   "en": "disappoint",
   "zh": "使失望",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˌɪsəpˈɔɪnt/"
  },
  {
   "en": "disapprove",
   "zh": "不赞成",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˌɪsəpɹˈuːv/"
  },
  {
   "en": "discard",
   "zh": "丢弃",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪˈskɑɹd/"
  },
  {
   "en": "discharge",
   "zh": "排放，卸货",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/ˈdɪsˌtʃɑɹdʒ/"
  },
  {
   "en": "discourage",
   "zh": "使气馁",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪskˈʌɹɪdʒ/"
  },
  {
   "en": "disguise",
   "zh": "伪装",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪsɡˈaɪz/"
  },
  {
   "en": "dismiss",
   "zh": "解雇，驳回",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪsmˈɪs/"
  },
  {
   "en": "distant",
   "zh": "遥远的",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈɪstənt/"
  },
  {
   "en": "distinct",
   "zh": "明显的",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪstˈɪŋkt/"
  },
  {
   "en": "distinction",
   "zh": "区别",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪstˈɪŋkʃən/"
  },
  {
   "en": "distinguish",
   "zh": "区分",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪstˈɪŋɡwɪʃ/"
  },
  {
   "en": "district",
   "zh": "区域",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈɪstɹɪkt/"
  },
  {
   "en": "disturb",
   "zh": "打扰",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪstˈɜːb/"
  },
  {
   "en": "diverse",
   "zh": "多样的",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/daɪvˈɜːs/"
  },
  {
   "en": "divide",
   "zh": "划分",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪvˈaɪd/"
  },
  {
   "en": "division",
   "zh": "分割，部门",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪvˈɪʒən/"
  },
  {
   "en": "divorce",
   "zh": "离婚",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɪvˈɔːs/"
  },
  {
   "en": "document",
   "zh": "文件",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/ˈdɑkjəmɛnt/"
  },
  {
   "en": "domestic",
   "zh": "国内的，家庭的",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dəmˈɛstɪk/"
  },
  {
   "en": "dominate",
   "zh": "主导",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈɒmɪnˌeɪt/"
  },
  {
   "en": "doubtful",
   "zh": "怀疑的",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dˈaʊtfəl/"
  },
  {
   "en": "draft",
   "zh": "草稿",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɹˈɑːft/"
  },
  {
   "en": "drama",
   "zh": "戏剧",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɹˈɑːmə/"
  },
  {
   "en": "dramatic",
   "zh": "戏剧性的",
-  "group": "Group 27"
+  "group": "Group 27",
+  "ipa": "/dɹəmˈætɪk/"
  },
  {
   "en": "duck",
   "zh": "鸭子，躲避",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/dˈʌk/"
  },
  {
   "en": "dump",
   "zh": "倾倒",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/dˈʌmp/"
  },
  {
   "en": "dust",
   "zh": "灰尘",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/dˈʌst/"
  },
  {
   "en": "eager",
   "zh": "渴望的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈiːɡə/"
  },
  {
   "en": "ease",
   "zh": "轻松，缓解",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈiːz/"
  },
  {
   "en": "echo",
   "zh": "回声",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈɛkəʊ/"
  },
  {
   "en": "economic",
   "zh": "经济的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˌiːkənˈɒmɪk/"
  },
  {
   "en": "economical",
   "zh": "节约的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˌiːkənˈɒmɪkəl/"
  },
  {
   "en": "economy",
   "zh": "经济",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪkˈɒnəmi/"
  },
  {
   "en": "elaborate",
   "zh": "详尽的，阐述",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪˈɫæbɝˌeɪt/"
  },
  {
   "en": "elect",
   "zh": "选举",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪlˈɛkt/"
  },
  {
   "en": "electrical",
   "zh": "电的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪlˈɛktɹɪkəl/"
  },
  {
   "en": "elegant",
   "zh": "优雅的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈɛlɪɡənt/"
  },
  {
   "en": "element",
   "zh": "元素",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈɛlɪmənt/"
  },
  {
   "en": "embarrass",
   "zh": "使尴尬",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛmbˈæɹəs/"
  },
  {
   "en": "emerge",
   "zh": "出现",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪmˈɜːdʒ/"
  },
  {
   "en": "emergency",
   "zh": "紧急情况",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪmˈɜːdʒənsi/"
  },
  {
   "en": "employee",
   "zh": "雇员",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛmplˈɔɪiː/"
  },
  {
   "en": "employment",
   "zh": "就业",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛmplˈɔɪmənt/"
  },
  {
   "en": "enable",
   "zh": "使能够",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛnˈeɪbəl/"
  },
  {
   "en": "encourage",
   "zh": "鼓励",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛnkˈʌɹɪdʒ/"
  },
  {
   "en": "engage",
   "zh": "从事，吸引",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛnɡˈeɪdʒ/"
  },
  {
   "en": "enlarge",
   "zh": "扩大",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛnlˈɑːdʒ/"
  },
  {
   "en": "envious",
   "zh": "嫉妒的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈɛnvɪəs/"
  },
  {
   "en": "era",
   "zh": "时代",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈiəɹə/"
  },
  {
   "en": "erode",
   "zh": "侵蚀",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪɹˈəʊd/"
  },
  {
   "en": "escape",
   "zh": "逃跑",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛskˈeɪp/"
  },
  {
   "en": "establish",
   "zh": "建立",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪstˈæblɪʃ/"
  },
  {
   "en": "event",
   "zh": "事件",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪvˈɛnt/"
  },
  {
   "en": "evident",
   "zh": "明显的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈɛvɪdənt/"
  },
  {
   "en": "evolve",
   "zh": "进化",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɪvˈɒlv/"
  },
  {
   "en": "exceed",
   "zh": "超过",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛksˈiːd/"
  },
  {
   "en": "exclude",
   "zh": "排除",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛksklˈuːd/"
  },
  {
   "en": "execute",
   "zh": "执行",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈɛksɪkjˌuːt/"
  },
  {
   "en": "experience",
   "zh": "经验",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛkspˈiəɹɪəns/"
  },
  {
   "en": "experiment",
   "zh": "实验",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛkspˈɛɹɪmənt/"
  },
  {
   "en": "expert",
   "zh": "专家",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈɛkspɜːt/"
  },
  {
   "en": "explode",
   "zh": "爆炸",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛksplˈəʊd/"
  },
  {
   "en": "export",
   "zh": "出口",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈɛkspɔɹt/"
  },
  {
   "en": "extend",
   "zh": "延伸",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛkstˈɛnd/"
  },
  {
   "en": "external",
   "zh": "外部的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛkstˈɜːnəl/"
  },
  {
   "en": "extra",
   "zh": "额外的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈɛkstɹə/"
  },
  {
   "en": "extreme",
   "zh": "极端的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ɛkstɹˈiːm/"
  },
  {
   "en": "facility",
   "zh": "设施",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/fəsˈɪlɪti/"
  },
  {
   "en": "fade",
   "zh": "褪色",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/fˈeɪd/"
  },
  {
   "en": "fate",
   "zh": "命运",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/fˈeɪt/"
  },
  {
   "en": "feel",
   "zh": "感觉",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/fˈiːl/"
  },
  {
   "en": "festival",
   "zh": "节日",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/fˈɛstɪvəl/"
  },
  {
   "en": "fiction",
   "zh": "小说",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/fˈɪkʃən/"
  },
  {
   "en": "file",
   "zh": "文件",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/ˈfaɪɫ/"
  },
  {
   "en": "final",
   "zh": "最终的",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/fˈaɪnəl/"
  },
  {
   "en": "flash",
   "zh": "闪光",
-  "group": "Group 28"
+  "group": "Group 28",
+  "ipa": "/flˈæʃ/"
  },
  {
   "en": "flee",
   "zh": "逃跑",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/flˈiː/"
  },
  {
   "en": "flock",
   "zh": "羊群，聚集",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/flˈɒk/"
  },
  {
   "en": "fluent",
   "zh": "流利的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/flˈuːənt/"
  },
  {
   "en": "fold",
   "zh": "折叠",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fˈəʊld/"
  },
  {
   "en": "forbid",
   "zh": "禁止",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fəbˈɪd/"
  },
  {
   "en": "form",
   "zh": "形式，形成",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fˈɔːm/"
  },
  {
   "en": "formal",
   "zh": "正式的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fˈɔːməl/"
  },
  {
   "en": "frank",
   "zh": "坦率的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fɹˈæŋk/"
  },
  {
   "en": "frown",
   "zh": "皱眉",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fɹˈaʊn/"
  },
  {
   "en": "fruit",
   "zh": "水果",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fɹˈuːt/"
  },
  {
   "en": "fund",
   "zh": "基金",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fˈʌnd/"
  },
  {
   "en": "fundamental",
   "zh": "基本的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fˌʌndəmˈɛntəl/"
  },
  {
   "en": "fuss",
   "zh": "大惊小怪",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fˈʌs/"
  },
  {
   "en": "future",
   "zh": "未来",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/fjˈuːtʃə/"
  },
  {
   "en": "gather",
   "zh": "聚集",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡˈæðə/"
  },
  {
   "en": "gaze",
   "zh": "凝视",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡˈeɪz/"
  },
  {
   "en": "gear",
   "zh": "齿轮，装备",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡˈiə/"
  },
  {
   "en": "generation",
   "zh": "一代",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/dʒˌɛnəɹˈeɪʃən/"
  },
  {
   "en": "genius",
   "zh": "天才",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/dʒˈiːnɪəs/"
  },
  {
   "en": "geography",
   "zh": "地理",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/dʒɪˈɒɡɹəfi/"
  },
  {
   "en": "gesture",
   "zh": "手势",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/dʒˈɛstʃə/"
  },
  {
   "en": "giant",
   "zh": "巨大的，巨人",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/dʒˈaɪənt/"
  },
  {
   "en": "glance",
   "zh": "瞥见",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡlˈɑːns/"
  },
  {
   "en": "glimpse",
   "zh": "一瞥",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡlˈɪmps/"
  },
  {
   "en": "global",
   "zh": "全球的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡlˈəʊbəl/"
  },
  {
   "en": "golden",
   "zh": "金色的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡˈəʊldən/"
  },
  {
   "en": "governor",
   "zh": "州长，管理者",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡˈʌvənə/"
  },
  {
   "en": "grab",
   "zh": "抓住",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡɹˈæb/"
  },
  {
   "en": "grace",
   "zh": "优雅",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡɹˈeɪs/"
  },
  {
   "en": "gradual",
   "zh": "渐进的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡɹˈædʒuːəl/"
  },
  {
   "en": "graduate",
   "zh": "毕业",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ˈɡɹædʒəˌweɪt/"
  },
  {
   "en": "grand",
   "zh": "宏大的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡɹˈænd/"
  },
  {
   "en": "grave",
   "zh": "坟墓，严重的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ˈɡɹeɪv/"
  },
  {
   "en": "greedy",
   "zh": "贪婪的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡɹˈiːdi/"
  },
  {
   "en": "grind",
   "zh": "磨碎",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡɹˈaɪnd/"
  },
  {
   "en": "gross",
   "zh": "总的，粗俗的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/ɡɹˈəʊs/"
  },
  {
   "en": "halt",
   "zh": "停止",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈɒlt/"
  },
  {
   "en": "handle",
   "zh": "处理，把手",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈændəl/"
  },
  {
   "en": "harbo(u)r",
   "zh": "港口，心怀",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/jˈuː/ /ˈɑː/"
  },
  {
   "en": "haste",
   "zh": "匆忙",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈeɪst/"
  },
  {
   "en": "hatred",
   "zh": "仇恨",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈeɪtɹɪd/"
  },
  {
   "en": "hazard",
   "zh": "危险",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈæzəd/"
  },
  {
   "en": "headquarters",
   "zh": "总部",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hɛdkwˈɔːtəz/"
  },
  {
   "en": "heal",
   "zh": "治愈",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈiːl/"
  },
  {
   "en": "heavy",
   "zh": "重的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈɛvi/"
  },
  {
   "en": "highlight",
   "zh": "突出",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈaɪlaɪt/"
  },
  {
   "en": "hono(u)rable",
   "zh": "光荣的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/jˈuː/"
  },
  {
   "en": "horror",
   "zh": "恐怖",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈɒɹə/"
  },
  {
   "en": "hostile",
   "zh": "敌对的",
-  "group": "Group 29"
+  "group": "Group 29",
+  "ipa": "/hˈɒstaɪl/"
  },
  {
   "en": "household",
   "zh": "家庭",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/hˈaʊshəʊld/"
  },
  {
   "en": "housing",
   "zh": "住房",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/hˈaʊzɪŋ/"
  },
  {
   "en": "hunger",
   "zh": "饥饿",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/hˈʌŋɡə/"
  },
  {
   "en": "hungry",
   "zh": "饥饿的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/hˈʌŋɡɹi/"
  },
  {
   "en": "hurry",
   "zh": "匆忙",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/hˈʌɹi/"
  },
  {
   "en": "ideal",
   "zh": "理想的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/aɪdˈiəl/"
  },
  {
   "en": "identify",
   "zh": "识别",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/aɪdˈɛntɪfˌaɪ/"
  },
  {
   "en": "ignorance",
   "zh": "无知",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ˈɪɡnəɹəns/"
  },
  {
   "en": "ignorant",
   "zh": "无知的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ˈɪɡnəɹənt/"
  },
  {
   "en": "image",
   "zh": "形象",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ˈɪmɪdʒ/"
  },
  {
   "en": "imaginary",
   "zh": "想象的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ɪmˈædʒɪnəɹi/"
  },
  {
   "en": "immediate",
   "zh": "立即的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ɪmˈiːdɪət/"
  },
  {
   "en": "immense",
   "zh": "巨大的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ɪmˈɛns/"
  },
  {
   "en": "impatient",
   "zh": "不耐烦的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ɪmpˈeɪʃənt/"
  },
  {
   "en": "implication",
   "zh": "暗示，影响",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ˌɪmplɪkˈeɪʃən/"
  },
  {
   "en": "import",
   "zh": "进口",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ˈɪmˌpɔɹt/"
  },
  {
   "en": "impressive",
   "zh": "印象深刻的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ɪmpɹˈɛsɪv/"
  },
  {
   "en": "improvement",
   "zh": "改进",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ɪmpɹˈuːvmənt/"
  },
  {
   "en": "increase",
   "zh": "增加",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ˈɪnˌkɹis/"
  },
  {
   "en": "incredible",
   "zh": "不可思议的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ɪnkɹˈɛdɪbəl/"
  },
  {
   "en": "independent",
   "zh": "独立的",
-  "group": "Group 30"
+  "group": "Group 30",
+  "ipa": "/ˌɪndɪpˈɛndənt/"
  },
  {
   "en": "interpret",
   "zh": "解释，口译",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/ɪntˈɜːpɹɪt/"
  },
  {
   "en": "intimate",
   "zh": "亲密的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/ˈɪnəmət/"
  },
  {
   "en": "invade",
   "zh": "入侵",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/ɪnvˈeɪd/"
  },
  {
   "en": "invent",
   "zh": "发明",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/ɪnvˈɛnt/"
  },
  {
   "en": "invest",
   "zh": "投资",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/ɪnvˈɛst/"
  },
  {
   "en": "legal",
   "zh": "合法的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/lˈiːɡəl/"
  },
  {
   "en": "less",
   "zh": "较少的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/lˈɛs/"
  },
  {
   "en": "liar",
   "zh": "骗子",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/lˈaɪə/"
  },
  {
   "en": "liberate",
   "zh": "解放",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/lˈɪbəɹˌeɪt/"
  },
  {
   "en": "licence/-nse",
   "zh": "执照",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/lˈaɪsəns/"
  },
  {
   "en": "mature",
   "zh": "成熟的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/mətʃˈɔː/"
  },
  {
   "en": "medium",
   "zh": "中等的，媒介",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/mˈiːdiəm/"
  },
  {
   "en": "membership",
   "zh": "会员资格",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/mˈɛmbəʃˌɪp/"
  },
  {
   "en": "memorial",
   "zh": "纪念的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/məmˈɔːɹɪəl/"
  },
  {
   "en": "memory",
   "zh": "记忆",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/mˈɛməɹˌi/"
  },
  {
   "en": "obligation",
   "zh": "义务",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/ˌɒblɪɡˈeɪʃən/"
  },
  {
   "en": "oblige",
   "zh": "迫使，感激",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/əblˈaɪdʒ/"
  },
  {
   "en": "obtain",
   "zh": "获得",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/ɒbtˈeɪn/"
  },
  {
   "en": "occupation",
   "zh": "职业，占领",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/ˌɒkjʊpˈeɪʃən/"
  },
  {
   "en": "occur",
   "zh": "发生",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/əkˈɜː/"
  },
  {
   "en": "permanent",
   "zh": "永久的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pˈɜːmənənt/"
  },
  {
   "en": "permission",
   "zh": "许可",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pəmˈɪʃən/"
  },
  {
   "en": "persist",
   "zh": "坚持",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pəsˈɪst/"
  },
  {
   "en": "personal",
   "zh": "个人的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pˈɜːsənəl/"
  },
  {
   "en": "physical",
   "zh": "身体的，物理的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/fˈɪzɪkəl/"
  },
  {
   "en": "primary",
   "zh": "主要的，初级的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pɹˈaɪməɹi/"
  },
  {
   "en": "prime",
   "zh": "主要的，最好的",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pɹˈaɪm/"
  },
  {
   "en": "principle",
   "zh": "原则",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pɹˈɪnsɪpəl/"
  },
  {
   "en": "printing",
   "zh": "印刷",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pɹˈɪntɪŋ/"
  },
  {
   "en": "priority",
   "zh": "优先",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pɹaɪˈɒɹɪti/"
  },
  {
   "en": "profession",
   "zh": "职业",
-  "group": "Group 31"
+  "group": "Group 31",
+  "ipa": "/pɹəfˈɛʃən/"
  },
  {
   "en": "investigate",
   "zh": "调查",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/ɪnvˈɛstɪɡˌeɪt/"
  },
  {
   "en": "invite",
   "zh": "邀请",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/ˌɪnˈvaɪt/"
  },
  {
   "en": "inward",
   "zh": "向内的",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/ˈɪnwəd/"
  },
  {
   "en": "irrigate",
   "zh": "灌溉",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/ˈɪɹɪɡˌeɪt/"
  },
  {
   "en": "isolate",
   "zh": "隔离",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/ˈaɪsəˌɫeɪt/"
  },
  {
   "en": "item",
   "zh": "物品，条款",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/ˈaɪtəm/"
  },
  {
   "en": "jealous",
   "zh": "嫉妒的",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/dʒˈɛləs/"
  },
  {
   "en": "journey",
   "zh": "旅程",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/dʒˈɜːni/"
  },
  {
   "en": "judge",
   "zh": "法官，判断",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/dʒˈʌdʒ/"
  },
  {
   "en": "junior",
   "zh": "较年幼的，大三",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/dʒˈuːnjə/"
  },
  {
   "en": "jury",
   "zh": "陪审团",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/dʒˈɔːɹi/"
  },
  {
   "en": "justify",
   "zh": "证明...正当",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/dʒˈʌstɪfˌaɪ/"
  },
  {
   "en": "keen",
   "zh": "热切的，敏锐的",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/kˈiːn/"
  },
  {
   "en": "killer",
   "zh": "杀手",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/kˈɪlə/"
  },
  {
   "en": "kind",
   "zh": "种类，友善的",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/kˈaɪnd/"
  },
  {
   "en": "label",
   "zh": "标签",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/lˈeɪbəl/"
  },
  {
   "en": "labo(u)r",
   "zh": "劳动",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/ˈɫɑboʊ/ /jˈuː/ /ˈɑː/"
  },
  {
   "en": "lag",
   "zh": "滞后",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/lˈæɡ/"
  },
  {
   "en": "large",
   "zh": "大的",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/lˈɑːdʒ/"
  },
  {
   "en": "later",
   "zh": "后来",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/lˈeɪtə/"
  },
  {
   "en": "launch",
   "zh": "发射，发起",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/lˈɔːntʃ/"
  },
  {
   "en": "law",
   "zh": "法律",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/lˈɔː/"
  },
  {
   "en": "lecture",
   "zh": "讲座",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/lˈɛktʃə/"
  },
  {
   "en": "lift",
   "zh": "举起，电梯",
-  "group": "Group 32"
+  "group": "Group 32",
+  "ipa": "/lˈɪft/"
  },
  {
   "en": "limitation",
   "zh": "限制",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˌɪmɪtˈeɪʃən/"
  },
  {
   "en": "link",
   "zh": "链接，联系",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˈɪŋk/"
  },
  {
   "en": "list",
   "zh": "列表",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˈɪst/"
  },
  {
   "en": "little",
   "zh": "少的",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˈɪtəl/"
  },
  {
   "en": "live",
   "zh": "居住，活的",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/ˈɫaɪv/"
  },
  {
   "en": "living",
   "zh": "生活，活着的",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˈɪvɪŋ/"
  },
  {
   "en": "loan",
   "zh": "贷款",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˈəʊn/"
  },
  {
   "en": "locate",
   "zh": "位于",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/ləʊkˈeɪt/"
  },
  {
   "en": "location",
   "zh": "位置",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/ləʊkˈeɪʃən/"
  },
  {
   "en": "logic",
   "zh": "逻辑",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˈɒdʒɪk/"
  },
  {
   "en": "logical",
   "zh": "合乎逻辑的",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˈɒdʒɪkəl/"
  },
  {
   "en": "loose",
   "zh": "松的",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˈuːs/"
  },
  {
   "en": "loyal",
   "zh": "忠诚的",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/lˈɔɪəl/"
  },
  {
   "en": "manage",
   "zh": "管理，设法做到",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mˈænɪdʒ/"
  },
  {
   "en": "manual",
   "zh": "手册，手动的",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mˈænjuːəl/"
  },
  {
   "en": "manufacture",
   "zh": "制造",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mˌænjuːfˈæktʃə/"
  },
  {
   "en": "mark",
   "zh": "标记，分数",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mˈɑːk/"
  },
  {
   "en": "master",
   "zh": "掌握，硕士",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mˈɑːstə/"
  },
  {
   "en": "material",
   "zh": "材料",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mətˈiəɹɪəl/"
  },
  {
   "en": "matter",
   "zh": "事情，要紧",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mˈætə/"
  },
  {
   "en": "mill",
   "zh": "工厂，磨坊",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mˈɪl/"
  },
  {
   "en": "miracle",
   "zh": "奇迹",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mˈɪɹəkəl/"
  },
  {
   "en": "miserable",
   "zh": "痛苦的",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mˈɪzɹəbəl/"
  },
  {
   "en": "mislead",
   "zh": "误导",
-  "group": "Group 33"
+  "group": "Group 33",
+  "ipa": "/mɪslˈiːd/"
  },
  {
   "en": "mission",
   "zh": "任务，使命",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/mˈɪʃən/"
  },
  {
   "en": "modesty",
   "zh": "谦虚",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/mˈɒdəsti/"
  },
  {
   "en": "moist",
   "zh": "潮湿的",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/mˈɔɪst/"
  },
  {
   "en": "motion",
   "zh": "运动，动议",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/mˈəʊʃən/"
  },
  {
   "en": "motive",
   "zh": "动机",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/mˈəʊtɪv/"
  },
  {
   "en": "mount",
   "zh": "登上，增加",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/mˈaʊnt/"
  },
  {
   "en": "mutual",
   "zh": "相互的",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/mjˈuːtʃuːəl/"
  },
  {
   "en": "myth",
   "zh": "神话",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/mˈɪθ/"
  },
  {
   "en": "namely",
   "zh": "即",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/nˈeɪmli/"
  },
  {
   "en": "natural",
   "zh": "自然的",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/nˈætʃəɹəl/"
  },
  {
   "en": "necessity",
   "zh": "必需品，必要性",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/nəsˈɛsɪti/"
  },
  {
   "en": "nerve",
   "zh": "神经，勇气",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/nˈɜːv/"
  },
  {
   "en": "nonsense",
   "zh": "胡说",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/nˈɒnsəns/"
  },
  {
   "en": "notify",
   "zh": "通知",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/nˈəʊtɪfˌaɪ/"
  },
  {
   "en": "novelist",
   "zh": "小说家",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/nˈɒvɪlˌɪst/"
  },
  {
   "en": "nuisance",
   "zh": "麻烦事",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/njˈuːsəns/"
  },
  {
   "en": "objection",
   "zh": "反对",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/ɒbdʒˈɛkʃən/"
  },
  {
   "en": "objective",
   "zh": "目标，客观的",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/ɒbdʒˈɛktɪv/"
  },
  {
   "en": "occurrence",
   "zh": "发生，事件",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/əkˈɜːɹəns/"
  },
  {
   "en": "odd",
   "zh": "奇怪的，奇数的",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/ˈɒd/"
  },
  {
   "en": "offense",
   "zh": "犯罪，冒犯",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/əˈfɛns/"
  },
  {
   "en": "offensive",
   "zh": "无礼的，攻击性的",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/əfˈɛnsɪv/"
  },
  {
   "en": "omit",
   "zh": "省略",
-  "group": "Group 34"
+  "group": "Group 34",
+  "ipa": "/əʊmˈɪt/"
  },
  {
   "en": "ordinary",
   "zh": "普通的",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/ˈɔːdɪnəɹi/"
  },
  {
   "en": "original",
   "zh": "原始的，原创的",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/əɹˈɪdʒɪnəl/"
  },
  {
   "en": "originality",
   "zh": "独创性",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/əɹˌɪdʒɪnˈælɪti/"
  },
  {
   "en": "outcome",
   "zh": "结果",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/ˈaʊtkʌm/"
  },
  {
   "en": "outlet",
   "zh": "出口，发泄途径",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/ˈaʊtlɛt/"
  },
  {
   "en": "outline",
   "zh": "大纲，轮廓",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/ˈaʊtlaɪn/"
  },
  {
   "en": "output",
   "zh": "输出，产量",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/ˈaʊtpʊt/"
  },
  {
   "en": "outset",
   "zh": "开始",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/ˈaʊtsɛt/"
  },
  {
   "en": "overlook",
   "zh": "俯瞰，忽视",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/ˈoʊvɝˌɫʊk/"
  },
  {
   "en": "owe",
   "zh": "欠",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/ˈəʊ/"
  },
  {
   "en": "package",
   "zh": "包裹，包装",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈækɪdʒ/"
  },
  {
   "en": "painful",
   "zh": "痛苦的",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈeɪnfəl/"
  },
  {
   "en": "panel",
   "zh": "面板，专门小组",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈænəl/"
  },
  {
   "en": "partial",
   "zh": "部分的，偏袒的",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈɑːʃəl/"
  },
  {
   "en": "passion",
   "zh": "激情",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈæʃən/"
  },
  {
   "en": "pat",
   "zh": "轻拍",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈæt/"
  },
  {
   "en": "patch",
   "zh": "补丁，小块土地",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈætʃ/"
  },
  {
   "en": "payment",
   "zh": "支付",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈeɪmənt/"
  },
  {
   "en": "perfect",
   "zh": "完美的",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/ˈpɝˌfɪkt/"
  },
  {
   "en": "pile",
   "zh": "堆",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈaɪl/"
  },
  {
   "en": "pinch",
   "zh": "捏，掐",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/pˈɪntʃ/"
  },
  {
   "en": "pleasure",
   "zh": "快乐",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/plˈɛʒə/"
  },
  {
   "en": "plunge",
   "zh": "投入，暴跌",
-  "group": "Group 35"
+  "group": "Group 35",
+  "ipa": "/plˈʌndʒ/"
  },
  {
   "en": "policy",
   "zh": "政策",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pˈɒlɪsi/"
  },
  {
   "en": "poll",
   "zh": "民意调查",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/ˈpoʊɫ/"
  },
  {
   "en": "pollute",
   "zh": "污染",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pəlˈuːt/"
  },
  {
   "en": "portable",
   "zh": "便携的",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pˈɔːtəbəl/"
  },
  {
   "en": "portion",
   "zh": "部分",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pˈɔːʃən/"
  },
  {
   "en": "pose",
   "zh": "造成，摆姿势",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pˈəʊz/"
  },
  {
   "en": "possible",
   "zh": "可能的",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pˈɒsəbəl/"
  },
  {
   "en": "potential",
   "zh": "潜在的，潜力",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pətˈɛnʃəl/"
  },
  {
   "en": "poverty",
   "zh": "贫困",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pˈɒvəti/"
  },
  {
   "en": "power",
   "zh": "力量，权力",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pˈaʊə/"
  },
  {
   "en": "pray",
   "zh": "祈祷",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˈeɪ/"
  },
  {
   "en": "predict",
   "zh": "预测",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹɪdˈɪkt/"
  },
  {
   "en": "preface",
   "zh": "前言",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˈɛfəs/"
  },
  {
   "en": "prefer",
   "zh": "更喜欢",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹɪfˈɜː/"
  },
  {
   "en": "pregnant",
   "zh": "怀孕的",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˈɛɡnənt/"
  },
  {
   "en": "prejudice",
   "zh": "偏见",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˈɛdʒuːdɪs/"
  },
  {
   "en": "preparation",
   "zh": "准备",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˌɛpəɹˈeɪʃən/"
  },
  {
   "en": "present",
   "zh": "现在的，礼物，呈现",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/ˈpɹɛzənt/"
  },
  {
   "en": "pressure",
   "zh": "压力",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˈɛʃə/"
  },
  {
   "en": "previous",
   "zh": "先前的",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˈiːvɪəs/"
  },
  {
   "en": "pride",
   "zh": "骄傲",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˈaɪd/"
  },
  {
   "en": "profile",
   "zh": "简介，轮廓",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˈəʊfaɪl/"
  },
  {
   "en": "profit",
   "zh": "利润",
-  "group": "Group 36"
+  "group": "Group 36",
+  "ipa": "/pɹˈɒfɪt/"
  },
  {
   "en": "program(me)",
   "zh": "程序，节目",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pɹˈəʊɡɹæm/ /mˈiː/"
  },
  {
   "en": "project",
   "zh": "项目，预测",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/ˈpɹɑdʒɛkt/"
  },
  {
   "en": "prominent",
   "zh": "突出的",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pɹˈɒmɪnənt/"
  },
  {
   "en": "pronounce",
   "zh": "发音，宣布",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pɹənˈaʊns/"
  },
  {
   "en": "proper",
   "zh": "适当的",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pɹˈɒpə/"
  },
  {
   "en": "proportional",
   "zh": "成比例的",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pɹəpˈɔːʃənəl/"
  },
  {
   "en": "protest",
   "zh": "抗议",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/ˈpɹoʊˌtɛst/"
  },
  {
   "en": "provide",
   "zh": "提供",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pɹəvˈaɪd/"
  },
  {
   "en": "provision",
   "zh": "供应，条款",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pɹəvˈɪʒən/"
  },
  {
   "en": "publish",
   "zh": "出版",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pˈʌblɪʃ/"
  },
  {
   "en": "punctual",
   "zh": "准时的",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pˈʌŋktʃuːəl/"
  },
  {
   "en": "punish",
   "zh": "惩罚",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pˈʌnɪʃ/"
  },
  {
   "en": "pursue",
   "zh": "追求",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/pəsjˈuː/"
  },
  {
   "en": "qualify",
   "zh": "合格",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/kwˈɒlɪfˌaɪ/"
  },
  {
   "en": "queue",
   "zh": "排队",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/kjˈuː/"
  },
  {
   "en": "quit",
   "zh": "退出，停止",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/kwˈɪt/"
  },
  {
   "en": "quote",
   "zh": "引用",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/kwˈəʊt/"
  },
  {
   "en": "radical",
   "zh": "激进的，根本的",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/ɹˈædɪkəl/"
  },
  {
   "en": "rage",
   "zh": "愤怒",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/ɹˈeɪdʒ/"
  },
  {
   "en": "raid",
   "zh": "突袭",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/ɹˈeɪd/"
  },
  {
   "en": "rare",
   "zh": "稀有的",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/ɹˈeə/"
  },
  {
   "en": "rarely",
   "zh": "很少",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/ɹˈeəli/"
  },
  {
   "en": "rather",
   "zh": "相当，宁愿",
-  "group": "Group 37"
+  "group": "Group 37",
+  "ipa": "/ɹˈɑːðə/"
  },
  {
   "en": "ratio",
   "zh": "比率",
-  "group": "Group 38"
+  "group": "Group 38",
+  "ipa": "/ɹˈeɪʃɪˌəʊ/"
  },
  {
   "en": "rational",
   "zh": "理性的",
-  "group": "Group 38"
+  "group": "Group 38",
+  "ipa": "/ɹˈæʃənəl/"
  },
  {
   "en": "react",
   "zh": "反应",
-  "group": "Group 38"
+  "group": "Group 38",
+  "ipa": "/ɹɪˈækt/"
  },
  {
   "en": "rear",
   "zh": "后部，抚养",
-  "group": "Group 38"
+  "group": "Group 38",
+  "ipa": "/ɹˈiə/"
  },
  {
   "en": "rebel",
   "zh": "反叛",
-  "group": "Group 38"
+  "group": "Group 38",
+  "ipa": "/ˈɹɛbəɫ/"
  },
  {
   "en": "recall",
   "zh": "回忆，召回",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ˈɹiˌkɔɫ/"
  },
  {
   "en": "reckon",
   "zh": "认为，估算",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹˈɛkən/"
  },
  {
   "en": "recognize/-ise",
   "zh": "认出，承认",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ˈɹɛkəɡˌnaɪz/ /ˈaɪz/"
  },
  {
   "en": "recommend",
   "zh": "推荐",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹˌɛkəmˈɛnd/"
  },
  {
   "en": "recover",
   "zh": "恢复",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪˈkəvɝ/"
  },
  {
   "en": "reference",
   "zh": "参考，提及",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹˈɛfɹəns/"
  },
  {
   "en": "refine",
   "zh": "精炼",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪfˈaɪn/"
  },
  {
   "en": "reflect",
   "zh": "反映，反思",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪflˈɛkt/"
  },
  {
   "en": "reform",
   "zh": "改革",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹəˈfɔɹm/"
  },
  {
   "en": "refresh",
   "zh": "刷新，使恢复精神",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪˈfɹɛʃ/"
  },
  {
   "en": "reject",
   "zh": "拒绝",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ˈɹidʒɛkt/"
  },
  {
   "en": "reliable",
   "zh": "可靠的",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪlˈaɪəbəl/"
  },
  {
   "en": "rely",
   "zh": "依赖",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪlˈaɪ/"
  },
  {
   "en": "remain",
   "zh": "保持，剩余",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪmˈeɪn/"
  },
  {
   "en": "remarkable",
   "zh": "非凡的",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪmˈɑːkəbəl/"
  },
  {
   "en": "remind",
   "zh": "提醒",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪmˈaɪnd/"
  },
  {
   "en": "representative",
   "zh": "代表",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹˌɛpɹɪzˈɛntətˌɪv/"
  },
  {
   "en": "reputation",
   "zh": "名声",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹˌɛpjuːtˈeɪʃən/"
  },
  {
   "en": "residence",
   "zh": "住所",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹˈɛzɪdəns/"
  },
  {
   "en": "resident",
   "zh": "居民",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹˈɛzɪdənt/"
  },
  {
   "en": "resign",
   "zh": "辞职",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹiˈsaɪn/"
  },
  {
   "en": "resistance",
   "zh": "抵抗",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪsˈɪstəns/"
  },
  {
   "en": "resistant",
   "zh": "抵抗的",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹɪsˈɪstənt/"
  },
  {
   "en": "resolve",
   "zh": "解决，决心",
-  "group": "Group 39"
+  "group": "Group 39",
+  "ipa": "/ɹiˈzɑɫv/"
  },
  {
   "en": "resort",
   "zh": "度假胜地，诉诸",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹiˈsɔɹt/"
  },
  {
   "en": "resource",
   "zh": "资源",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹɪzˈɔːs/"
  },
  {
   "en": "respective",
   "zh": "各自的",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹɪspˈɛktɪv/"
  },
  {
   "en": "respond",
   "zh": "回应",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹɪspˈɒnd/"
  },
  {
   "en": "restore",
   "zh": "恢复",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹɪˈstɔɹ/"
  },
  {
   "en": "restrict",
   "zh": "限制",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹɪstɹˈɪkt/"
  },
  {
   "en": "retire",
   "zh": "退休",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹɪtˈaɪə/"
  },
  {
   "en": "reward",
   "zh": "奖励",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹɪwˈɔːd/"
  },
  {
   "en": "riot",
   "zh": "暴乱",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹˈaɪət/"
  },
  {
   "en": "rise",
   "zh": "上升",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹˈaɪz/"
  },
  {
   "en": "rival",
   "zh": "竞争对手",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹˈaɪvəl/"
  },
  {
   "en": "romantic",
   "zh": "浪漫的",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹəʊmˈæntɪk/"
  },
  {
   "en": "rotate",
   "zh": "旋转",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹəʊtˈeɪt/"
  },
  {
   "en": "rough",
   "zh": "粗糙的",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹˈʌf/"
  },
  {
   "en": "rouse",
   "zh": "唤醒",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹˈaʊz/"
  },
  {
   "en": "routine",
   "zh": "常规",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ɹuˈtin/"
  },
  {
   "en": "sake",
   "zh": "缘故",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ˈseɪk/"
  },
  {
   "en": "sale",
   "zh": "销售",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/sˈeɪl/"
  },
  {
   "en": "sample",
   "zh": "样本",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/sˈɑːmpəl/"
  },
  {
   "en": "save",
   "zh": "拯救，节省",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/sˈeɪv/"
  },
  {
   "en": "scarce",
   "zh": "稀少的",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/skˈeəs/"
  },
  {
   "en": "scarcely",
   "zh": "几乎不",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/skˈeəsli/"
  },
  {
   "en": "scatter",
   "zh": "散开",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/skˈætə/"
  },
  {
   "en": "scenery",
   "zh": "风景",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/sˈiːnəɹi/"
  },
  {
   "en": "schedule",
   "zh": "日程表",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/ʃˈɛdjuːl/"
  },
  {
   "en": "scold",
   "zh": "责骂",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/skˈəʊld/"
  },
  {
   "en": "scratch",
   "zh": "抓，划痕",
-  "group": "Group 40"
+  "group": "Group 40",
+  "ipa": "/skɹˈætʃ/"
  },
  {
   "en": "screen",
   "zh": "屏幕，筛选",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/skɹˈiːn/"
  },
  {
   "en": "screw",
   "zh": "螺丝，拧",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/skɹˈuː/"
  },
  {
   "en": "search",
   "zh": "搜索",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈɜːtʃ/"
  },
  {
   "en": "section",
   "zh": "部分，部门",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈɛkʃən/"
  },
  {
   "en": "seize",
   "zh": "抓住",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈiːz/"
  },
  {
   "en": "select",
   "zh": "选择",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sɪlˈɛkt/"
  },
  {
   "en": "selection",
   "zh": "选择",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sɪlˈɛkʃən/"
  },
  {
   "en": "sensible",
   "zh": "明智的",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈɛnsəbəl/"
  },
  {
   "en": "sentence",
   "zh": "句子，判决",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈɛntəns/"
  },
  {
   "en": "sequence",
   "zh": "顺序",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈiːkwəns/"
  },
  {
   "en": "session",
   "zh": "会议，一段时间",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈɛʃən/"
  },
  {
   "en": "setting",
   "zh": "环境，设置",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈɛtɪŋ/"
  },
  {
   "en": "settlement",
   "zh": "解决，定居点",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈɛtəlmənt/"
  },
  {
   "en": "severely",
   "zh": "严重地",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sɪvˈiəli/"
  },
  {
   "en": "shadow",
   "zh": "影子",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ʃˈædəʊ/"
  },
  {
   "en": "shallow",
   "zh": "浅的",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ʃˈæləʊ/"
  },
  {
   "en": "sharpen",
   "zh": "削尖，使敏锐",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ʃˈɑːpən/"
  },
  {
   "en": "shelter",
   "zh": "庇护所",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ʃˈɛltə/"
  },
  {
   "en": "shield",
   "zh": "盾牌，保护",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ʃˈiːld/"
  },
  {
   "en": "shiver",
   "zh": "颤抖",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ʃˈɪvə/"
  },
  {
   "en": "shortage",
   "zh": "短缺",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ʃˈɔːtɪdʒ/"
  },
  {
   "en": "show",
   "zh": "展示",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ʃˈəʊ/"
  },
  {
   "en": "shrug",
   "zh": "耸肩",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ʃɹˈʌɡ/"
  },
  {
   "en": "significance",
   "zh": "重要性",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sɪɡnˈɪfɪkəns/"
  },
  {
   "en": "sin",
   "zh": "罪过",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/ˈsɪn/"
  },
  {
   "en": "sketch",
   "zh": "素描，概述",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/skˈɛtʃ/"
  },
  {
   "en": "snap",
   "zh": "折断，快照",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/snˈæp/"
  },
  {
   "en": "soak",
   "zh": "浸泡",
-  "group": "Group 41"
+  "group": "Group 41",
+  "ipa": "/sˈəʊk/"
  },
  {
   "en": "sole",
   "zh": "唯一的，脚底",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/sˈəʊl/"
  },
  {
   "en": "solve",
   "zh": "解决",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/sˈɒlv/"
  },
  {
   "en": "sometime",
   "zh": "某时",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/sˈʌmtaɪm/"
  },
  {
   "en": "sound",
   "zh": "声音，健全的",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/sˈaʊnd/"
  },
  {
   "en": "span",
   "zh": "跨度",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/spˈæn/"
  },
  {
   "en": "specially",
   "zh": "专门地",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/spˈɛʃəlˌi/"
  },
  {
   "en": "sphere",
   "zh": "球体，领域",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/sfˈiə/"
  },
  {
   "en": "sportsman",
   "zh": "运动员",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/spˈɔːtsmən/"
  },
  {
   "en": "spring",
   "zh": "春天，泉水，跳跃",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/spɹˈɪŋ/"
  },
  {
   "en": "stack",
   "zh": "堆叠",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈæk/"
  },
  {
   "en": "stain",
   "zh": "污点",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈeɪn/"
  },
  {
   "en": "stake",
   "zh": "股份，赌注",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈeɪk/"
  },
  {
   "en": "state",
   "zh": "状态，国家，陈述",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈeɪt/"
  },
  {
   "en": "steer",
   "zh": "驾驶",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈiə/"
  },
  {
   "en": "stem",
   "zh": "茎，起源于",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈɛm/"
  },
  {
   "en": "stiff",
   "zh": "僵硬的",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈɪf/"
  },
  {
   "en": "sting",
   "zh": "刺，蜇",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈɪŋ/"
  },
  {
   "en": "stir",
   "zh": "搅拌，激起",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈɜː/"
  },
  {
   "en": "stock",
   "zh": "股票，库存",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈɒk/"
  },
  {
   "en": "stress",
   "zh": "压力，强调",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stɹˈɛs/"
  },
  {
   "en": "stretch",
   "zh": "伸展",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stɹˈɛtʃ/"
  },
  {
   "en": "stroke",
   "zh": "中风，击打",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stɹˈəʊk/"
  },
  {
   "en": "structure",
   "zh": "结构",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stɹˈʌktʃə/"
  },
  {
   "en": "style",
   "zh": "风格",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/stˈaɪl/"
  },
  {
   "en": "subsequent",
   "zh": "随后的",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/sˈʌbsɪkwənt/"
  },
  {
   "en": "substance",
   "zh": "物质",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/sˈʌbstəns/"
  },
  {
   "en": "succeed",
   "zh": "成功，继任",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/səksˈiːd/"
  },
  {
   "en": "suicide",
   "zh": "自杀",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/sˈuːɪsˌaɪd/"
  },
  {
   "en": "summarize/-ise",
   "zh": "总结",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/ˈsəmɝˌaɪz/ /ˈaɪz/"
  },
  {
   "en": "summit",
   "zh": "峰会，顶峰",
-  "group": "Group 42"
+  "group": "Group 42",
+  "ipa": "/sˈʌmɪt/"
  },
  {
   "en": "superior",
   "zh": "优越的，上级",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/suːpˈiəɹɪə/"
  },
  {
   "en": "surround",
   "zh": "包围",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/səɹˈaʊnd/"
  },
  {
   "en": "survival",
   "zh": "生存",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/səvˈaɪvəl/"
  },
  {
   "en": "survive",
   "zh": "幸存",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/səvˈaɪv/"
  },
  {
   "en": "suspect",
   "zh": "怀疑",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/ˈsəsˌpɛkt/"
  },
  {
   "en": "suspend",
   "zh": "暂停，悬挂",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/səspˈɛnd/"
  },
  {
   "en": "suspicion",
   "zh": "怀疑",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/səspˈɪʃən/"
  },
  {
   "en": "sweep",
   "zh": "打扫，席卷",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/swˈiːp/"
  },
  {
   "en": "switch",
   "zh": "开关，转换",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/swˈɪtʃ/"
  },
  {
   "en": "symbolic",
   "zh": "象征的",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/sɪmbˈɒlɪk/"
  },
  {
   "en": "talent",
   "zh": "才能",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈælənt/"
  },
  {
   "en": "teach",
   "zh": "教",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈiːtʃ/"
  },
  {
   "en": "temperature",
   "zh": "温度",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈɛmpɹɪtʃə/"
  },
  {
   "en": "temporary",
   "zh": "临时的",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈɛmpɹəɹˌi/"
  },
  {
   "en": "tension",
   "zh": "紧张",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈɛnʃən/"
  },
  {
   "en": "terminal",
   "zh": "终点站，末端的",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈɜːmɪnəl/"
  },
  {
   "en": "thirst",
   "zh": "口渴，渴望",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/θˈɜːst/"
  },
  {
   "en": "thoughtful",
   "zh": "深思的，体贴的",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/θˈɔːtfəl/"
  },
  {
   "en": "threaten",
   "zh": "威胁",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/θɹˈɛtən/"
  },
  {
   "en": "thrive",
   "zh": "茁壮成长",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/θɹˈaɪv/"
  },
  {
   "en": "tide",
   "zh": "潮水",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈaɪd/"
  },
  {
   "en": "tidy",
   "zh": "整洁的",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈaɪdi/"
  },
  {
   "en": "timber",
   "zh": "木材",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈɪmbə/"
  },
  {
   "en": "tired",
   "zh": "疲倦的",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈaɪəd/"
  },
  {
   "en": "title",
   "zh": "标题，头衔",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈaɪtəl/"
  },
  {
   "en": "tone",
   "zh": "语气，音调",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tˈəʊn/"
  },
  {
   "en": "transformation",
   "zh": "转变",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tɹænsfɔːmˈeɪʃən/"
  },
  {
   "en": "triumph",
   "zh": "胜利",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tɹˈaɪʌmf/"
  },
  {
   "en": "trouble",
   "zh": "麻烦",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tɹˈʌbəl/"
  },
  {
   "en": "trust",
   "zh": "信任",
-  "group": "Group 43"
+  "group": "Group 43",
+  "ipa": "/tɹˈʌst/"
  },
  {
   "en": "try",
   "zh": "尝试",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/tɹˈaɪ/"
  },
  {
   "en": "tutor",
   "zh": "导师，辅导",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/tjˈuːtə/"
  },
  {
   "en": "type",
   "zh": "类型，打字",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/tˈaɪp/"
  },
  {
   "en": "typical",
   "zh": "典型的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/tˈɪpɪkəl/"
  },
  {
   "en": "unceasingly",
   "zh": "不断地",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ʌnsˈiːsɪŋli/"
  },
  {
   "en": "uncover",
   "zh": "揭露",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ʌnkˈʌvə/"
  },
  {
   "en": "understanding",
   "zh": "理解",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ˌʌndəstˈændɪŋ/"
  },
  {
   "en": "uneasy",
   "zh": "不安的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ʌnˈiːzi/"
  },
  {
   "en": "unique",
   "zh": "独特的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/juːnˈiːk/"
  },
  {
   "en": "universal",
   "zh": "普遍的，通用的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/jˌuːnɪvˈɜːsəl/"
  },
  {
   "en": "unload",
   "zh": "卸载",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ʌnlˈəʊd/"
  },
  {
   "en": "unnatural",
   "zh": "不自然的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ʌnnˈætʃəɹəl/"
  },
  {
   "en": "upright",
   "zh": "直立的，正直的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ˈʌpɹaɪt/"
  },
  {
   "en": "up-to-date",
   "zh": "最新的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ˈʌp/ /tˈuː/ /dˈeɪt/"
  },
  {
   "en": "usage",
   "zh": "使用，用法",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/jˈuːsɪdʒ/"
  },
  {
   "en": "used",
   "zh": "用过的，习惯于",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ˈjuzd/"
  },
  {
   "en": "utility",
   "zh": "效用，公用事业",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/juːtˈɪlɪti/"
  },
  {
   "en": "valid",
   "zh": "有效的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈælɪd/"
  },
  {
   "en": "value",
   "zh": "价值",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈæljuː/"
  },
  {
   "en": "vanish",
   "zh": "消失",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈænɪʃ/"
  },
  {
   "en": "variable",
   "zh": "变量，可变的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈeəɹɪəbəl/"
  },
  {
   "en": "variety",
   "zh": "多样性",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vəɹˈaɪəti/"
  },
  {
   "en": "victim",
   "zh": "受害者",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈɪktɪm/"
  },
  {
   "en": "vigorous",
   "zh": "精力充沛的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈɪɡəɹəs/"
  },
  {
   "en": "violate",
   "zh": "违反",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈaɪəleɪt/"
  },
  {
   "en": "violence",
   "zh": "暴力",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈaɪələns/"
  },
  {
   "en": "virtual",
   "zh": "虚拟的，实际上的",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈɜːtʃuːəl/"
  },
  {
   "en": "virtue",
   "zh": "美德",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈɜːtʃuː/"
  },
  {
   "en": "volunteer",
   "zh": "志愿者",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˌɒləntˈiə/"
  },
  {
   "en": "vote",
   "zh": "投票",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/vˈəʊt/"
  },
  {
   "en": "wage",
   "zh": "工资",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/wˈeɪdʒ/"
  },
  {
   "en": "wait",
   "zh": "等待",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/wˈeɪt/"
  },
  {
   "en": "wander",
   "zh": "漫步",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/wˈɒndə/"
  },
  {
   "en": "whereas",
   "zh": "然而",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/wˈeəɹəz/"
  },
  {
   "en": "wire",
   "zh": "电线",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/wˈaɪə/"
  },
  {
   "en": "wit",
   "zh": "智慧",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/wˈɪt/"
  },
  {
   "en": "within",
   "zh": "在...之内",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/wɪðˈɪn/"
  },
  {
   "en": "wreck",
   "zh": "失事，破坏",
-  "group": "Group 44"
+  "group": "Group 44",
+  "ipa": "/ɹˈɛk/"
  }
 ]

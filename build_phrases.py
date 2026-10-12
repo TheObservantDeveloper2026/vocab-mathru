@@ -56,9 +56,10 @@ def build_web(data: list) -> None:
 def build_apkg(data: list) -> None:
     deck = genanki.Deck(DECK_ID, "英语词组卡（英文→中文）")
     for e in data:
+        en_field = e["en"] + (f"<div style=\"font-size:16px;color:#6b7280;font-weight:400;margin-top:8px\">{e['ipa']}</div>" if e.get("ipa") else "")
         deck.add_note(genanki.Note(
             model=model,
-            fields=[e["en"], e["zh"], e["group"]],
+            fields=[en_field, e["zh"], e["group"]],
             tags=[e["group"].replace(" ", "")],
             guid=genanki.guid_for("phrase::" + e["en"]),
         ))

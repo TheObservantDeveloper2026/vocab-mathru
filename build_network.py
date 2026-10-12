@@ -46,6 +46,8 @@ hr#answer { border: none; border-top: 1px solid #dfe3ee; margin: 22px 0; }
 
 
 def parse() -> list:
+    phon_path = BASE / "phonetics.json"
+    phon = json.loads(phon_path.read_text(encoding="utf-8")) if phon_path.exists() else {}
     lines = SRC.read_text(encoding="utf-8").splitlines()
     entries = []
     group = ""
@@ -63,7 +65,7 @@ def parse() -> list:
             continue
         en = cells[0]
         zh = f"{cells[1]} · {cells[2]}" if len(cells) >= 3 else cells[1]
-        entries.append({"en": en, "zh": zh, "group": group})
+        entries.append({"en": en, "zh": zh, "group": group, "ipa": phon.get("e:" + en, "")})
 
     # dedupe keep-first, but prefer richer translation (full name included)
     by_key, order = {}, []
@@ -100,9 +102,10 @@ def build_apkg(data: list) -> None:
     random.seed(44)
     deck = genanki.Deck(DECK_ID, "网络工程师英语词汇（英文→中文）")
     for e in data:
+        en_field = e["en"] + (f"<div style=\"font-size:16px;color:#6b7280;font-weight:400;margin-top:8px\">{e['ipa']}</div>" if e.get("ipa") else "")
         deck.add_note(genanki.Note(
             model=model,
-            fields=[e["en"], e["zh"], e["group"]],
+            fields=[en_field, e["zh"], e["group"]],
             tags=[e["group"].split("、")[0]],
             guid=genanki.guid_for(GUID_PREFIX + e["en"]),
         ))
