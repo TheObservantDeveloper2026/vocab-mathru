@@ -456,8 +456,13 @@ function renderDone() {
 let _audioCache = {};  // url -> Audio element
 
 function audioUrl(rel) {
-  // data.json 里存的相对路径是 "audio/xxx.mp3"
-  return rel ? new URL(rel, document.baseURI).href : '';
+  // rel 形如 "audio/xxx.mp3"（相对于仓库根目录）
+  // 从当前页面路径计算需要往上几级：仓库根 = segments[0]，子目录多加一级 ../
+  if (!rel) return '';
+  const p = location.pathname.replace(/index\.html$/, '').replace(/\/$/, '');
+  const segs = p.split('/').filter(Boolean);   // ["vocab-cards"] 或 ["vocab-cards","phrases"]
+  const up = '../'.repeat(Math.max(0, segs.length - 1));  // phrases 页需要 1 级，根页 0 级
+  return new URL(up + rel, document.baseURI).href;
 }
 
 function playAudio(url, btn) {
