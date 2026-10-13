@@ -452,30 +452,36 @@ function renderDone() {
   updateHeader();
 }
 
-// ---------- audio playback (MP3 files, works on all devices incl. Android/WeChat/Quark) ----------
-let _audioCache = {};  // url -> Audio element
+// ---------- audio playback (MP3 files, desktop + mobile) ----------
+let _audioCache = {};          // rel(url) -> Audio element
+const _audioRev = String(Date.now());  // 会话固定版本号，绕过 HTTP 缓存的旧 404
 
 function audioUrl(rel) {
-  // rel 形如 "audio/xxx.mp3"（相对于仓库根目录）
-  // 从当前页面路径计算需要往上几级：仓库根 = segments[0]，子目录多加一级 ../
   if (!rel) return '';
   const p = location.pathname.replace(/index\.html$/, '').replace(/\/$/, '');
-  const segs = p.split('/').filter(Boolean);   // ["vocab-cards"] 或 ["vocab-cards","phrases"]
-  const up = '../'.repeat(Math.max(0, segs.length - 1));  // phrases 页需要 1 级，根页 0 级
+  const segs = p.split('/').filter(Boolean);
+  const up = '../'.repeat(Math.max(0, segs.length - 1));
   return new URL(up + rel, document.baseURI).href;
 }
 
 function playAudio(url, btn) {
   if (!url) return;
-  // 停掉上一条（如果同一条正在播就重播）
+  // 停掉上一条不同音频
   const prev = _audioCache['_current'];
   if (prev && prev !== _audioCache[url]) {
     try { prev.pause(); prev.currentTime = 0; } catch(e) {}
   }
   let a = _audioCache[url];
-  if (!a) { a = new Audio(); a.preload = 'none'; _audioCache[url] = a; }
+  // 首次创建 或 之前 error 过 → 重建（Chrome 可能记住 error 状态）
+  if (!a || a.error) {
+    a = new Audio();
+    a.preload = 'none';
+    // 首次 src 带会话版本号，绕过 HTTP 缓存的旧 404 响应
+    a.src = url + (url.includes('?') ? '&' : '?') + 'v=' + _audioRev;
+    _audioCache[url] = a;
+  }
   _audioCache['_current'] = a;
-  a.src = url;  // 重新赋值以触发重新加载/播放（不同浏览器行为不同）
+  // 注意：不再每次都 a.src = url，避免触发 abort 正在加载的请求
   if (btn) { btn.classList.add('playing'); }
   const cleanup = () => { if (btn) btn.classList.remove('playing'); };
   a.onended = cleanup; a.onerror = cleanup;
