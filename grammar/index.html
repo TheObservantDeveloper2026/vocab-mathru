@@ -452,50 +452,41 @@ function renderDone() {
   updateHeader();
 }
 
-// ---------- TTS speak ----------
-let _enVoice = null;
-let _voicesReady = false;
-function pickVoice() {
-  const vs = window.speechSynthesis.getVoices();
-  _enVoice = vs.find(v => /en[-_]GB/i.test(v.lang))
-          || vs.find(v => /en[-_]US/i.test(v.lang))
-          || vs.find(v => v.lang && v.lang.toLowerCase().startsWith('en'))
-          || null;
-  if (vs.length > 0) _voicesReady = true;
-}
-function initVoice() {
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
-  pickVoice();
-  window.speechSynthesis.onvoiceschanged = pickVoice;
-}
-initVoice();
+// ---------- audio playback (MP3 files, works on all devices incl. Android/WeChat/Quark) ----------
+let _audioCache = {};  // url -> Audio element
 
-let _playingBtn = null;
-function speak(text, btn) {
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
-  const clean = text.replace(/\.\.\./g, ' ').replace(/[.]+/g, '').trim();
-  if (!clean) return;
-  // 移动端（iOS Safari / Android Chrome）上 cancel() 紧接着 speak() 会把新 utterance 也取消，
-  // 这里只在上一句明显卡壳（speaking 且已超过 4s）时才 cancel；否则让短句自然排队
-  if (window.speechSynthesis.speaking && window.speechSynthesis.paused) {
-    window.speechSynthesis.cancel();
-  }
-  // 移动端可能初始 paused，resume 确保可播
-  try { window.speechSynthesis.resume(); } catch(e) {}
-  // speak 时重新挑 voice：initVoice 可能在 voiceschanged 触发前就跑完了
-  pickVoice();
-  const u = new SpeechSynthesisUtterance(clean);
-  u.lang = 'en-GB';
-  if (_enVoice) u.voice = _enVoice;
-  u.rate = 1.0;        // 移动端对非 1.0 rate 敏感
-  u.pitch = 1;
-  u.onstart = () => { if (btn) { _playingBtn = btn; btn.classList.add('playing'); } };
-  const done = () => { if (btn) { btn.classList.remove('playing'); } _playingBtn = null; };
-  u.onend = done; u.onerror = done;
-  window.speechSynthesis.speak(u);
+function audioUrl(rel) {
+  // data.json 里存的相对路径是 "audio/xxx.mp3"
+  return rel ? new URL(rel, document.baseURI).href : '';
 }
-$('speakFront').addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); const d = DATA[queue[cur]]; speak(d.en, $('speakFront')); });
-$('speakBack').addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); const d = DATA[queue[cur]]; speak(d.en, $('speakBack')); });
+
+function playAudio(url, btn) {
+  if (!url) return;
+  // 停掉上一条（如果同一条正在播就重播）
+  const prev = _audioCache['_current'];
+  if (prev && prev !== _audioCache[url]) {
+    try { prev.pause(); prev.currentTime = 0; } catch(e) {}
+  }
+  let a = _audioCache[url];
+  if (!a) { a = new Audio(); a.preload = 'none'; _audioCache[url] = a; }
+  _audioCache['_current'] = a;
+  a.src = url;  // 重新赋值以触发重新加载/播放（不同浏览器行为不同）
+  if (btn) { btn.classList.add('playing'); }
+  const cleanup = () => { if (btn) btn.classList.remove('playing'); };
+  a.onended = cleanup; a.onerror = cleanup;
+  try { a.play().catch(e => { console.warn('audio play failed:', e); cleanup(); }); } catch(e) { cleanup(); }
+}
+
+$('speakFront').addEventListener('click', e => {
+  e.stopPropagation(); e.preventDefault();
+  const d = DATA[queue[cur]];
+  if (d.audio) { playAudio(audioUrl(d.audio), $('speakFront')); }
+});
+$('speakBack').addEventListener('click', e => {
+  e.stopPropagation(); e.preventDefault();
+  const d = DATA[queue[cur]];
+  if (d.audio) { playAudio(audioUrl(d.audio), $('speakBack')); }
+});
 
 // ---------- interactions ----------
 function flip() {
