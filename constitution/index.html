@@ -139,7 +139,29 @@
     color: var(--text-sub);
     font-weight: 400;
     letter-spacing: .3px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
   }
+  .speak-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 2px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    transition: transform .12s, background .15s;
+  }
+  .speak-btn svg { width: 20px; height: 20px; display: block; }
+  .face.back .speak-btn { margin-top: 14px; }
+  .speak-btn:hover { background: #eef1fb; }
+  .speak-btn:active { transform: scale(.92); }
+  .speak-btn.playing svg { animation: spk 1s ease-in-out infinite; }
+  @keyframes spk { 0%,100%{transform:scale(1)} 50%{transform:scale(1.15)} }
   .hint { margin-top: 18px; font-size: 13px; color: var(--text-sub); }
   .tag {
     position: absolute;
@@ -251,7 +273,12 @@
           <span class="known-dot" id="knownDot" hidden>已掌握</span>
           <span class="wrong-dot" id="wrongDot" hidden>错题</span>
           <div class="word" id="wordFront"></div>
-          <div class="ipa" id="ipaFront" hidden></div>
+          <div class="ipa" id="ipaFront" hidden>
+            <button class="speak-btn" id="speakFront" title="朗读" aria-label="朗读英语">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </button>
+            <span id="ipaText"></span>
+          </div>
           <div class="hint">先在脑中回忆宪法条文，点击卡片查看</div>
           <span class="pos" id="posFront"></span>
         </div>
@@ -261,6 +288,9 @@
           <span class="tag" id="tagBack"></span>
           <div class="word zh" id="wordBack"></div>
           <div class="hint" id="enBack"></div>
+          <button class="speak-btn" id="speakBack" hidden title="朗读" aria-label="朗读英语">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          </button>
         </div>
       </div>
     </div>
@@ -364,8 +394,10 @@ function render() {
   $('btnKnown').hidden = true;
   // 正面内容立即更新（翻回时正面后半段才可见，安全）
   $('wordFront').innerHTML = d.en;
-  $('ipaFront').textContent = d.ipa || '';
+  $('ipaText').textContent = d.ipa || '';
   $('ipaFront').hidden = !d.ipa;
+  $('speakFront').hidden = !d.ipa;
+  $('speakBack').hidden = !d.ipa;
   $('tagFront').textContent = d.group;
   $('knownDot').hidden = mode === 'wrong' || !known.has(d.en);
   $('wrongDot').hidden = !wrong.has(d.en);
@@ -419,6 +451,42 @@ function renderDone() {
   $('progressNum').textContent = `${queue.length} / ${queue.length}`;
   updateHeader();
 }
+
+// ---------- TTS speak ----------
+let _enVoice = null;
+function initVoice() {
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+  const pick = () => {
+    const vs = window.speechSynthesis.getVoices();
+    // 优先英式英语，其次美式，再其次任何英语
+    _enVoice = vs.find(v => /en[-_]GB/i.test(v.lang))
+            || vs.find(v => /en[-_]US/i.test(v.lang))
+            || vs.find(v => v.lang && v.lang.toLowerCase().startsWith('en'))
+            || null;
+  };
+  pick();                          // 部分浏览器 getVoices() 异步，立即尝试
+  window.speechSynthesis.onvoiceschanged = pick;  // 再等 voiceschanged 事件
+}
+initVoice();
+
+let _playingBtn = null;
+function speak(text, btn) {
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+  const clean = text.replace(/\.\.\./g, ' ').replace(/[.]+/g, '');
+  if (!clean.trim()) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(clean);
+  u.lang = 'en-GB';
+  if (_enVoice) u.voice = _enVoice;
+  u.rate = 0.95;
+  u.pitch = 1;
+  u.onstart = () => { if (btn) { _playingBtn = btn; btn.classList.add('playing'); } };
+  const done = () => { if (btn) { btn.classList.remove('playing'); } _playingBtn = null; };
+  u.onend = done; u.onerror = done;
+  window.speechSynthesis.speak(u);
+}
+$('speakFront').addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); const d = DATA[queue[cur]]; speak(d.en, $('speakFront')); });
+$('speakBack').addEventListener('click', e => { e.stopPropagation(); e.preventDefault(); const d = DATA[queue[cur]]; speak(d.en, $('speakBack')); });
 
 // ---------- interactions ----------
 function flip() {
