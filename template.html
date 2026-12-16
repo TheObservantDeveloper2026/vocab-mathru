@@ -388,6 +388,42 @@
   .quiz-result .wrong-item b { font-size: 14px; }
   .quiz-result .wrong-item span { color: var(--text-sub); }
 
+  /* ---------- 专项训练（听力默写 / 中译英 / 英英释义） ---------- */
+  .train-scope { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 13px; color: var(--text-sub); }
+  .train-scope select { flex: 1; min-width: 0; }
+  .train-mode { font-size: 12px; font-weight: 700; letter-spacing: .5px; color: var(--primary); margin-bottom: 10px; }
+  .train-hint { font-size: 12px; color: var(--text-sub); margin-top: 10px; line-height: 1.6; }
+  .train-say {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 76px; height: 76px; border: none; border-radius: 50%; cursor: pointer;
+    background: var(--primary); color: #fff; box-shadow: 0 8px 20px rgba(79,110,247,.35);
+  }
+  .train-say svg { width: 34px; height: 34px; }
+  .train-say.playing { animation: tPulse 1s ease-in-out infinite; }
+  @keyframes tPulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.07); } }
+  .train-cn { font-size: 20px; line-height: 1.6; font-weight: 600; }
+  .train-def { font-size: 17px; line-height: 1.65; text-align: left; }
+  .train-input {
+    width: 100%; box-sizing: border-box; font-size: 16px; padding: 12px 14px;
+    border: 1.5px solid #dfe3ee; border-radius: 12px; background: #fff; color: var(--text);
+    margin-bottom: 12px;
+  }
+  .train-input:focus { outline: none; border-color: var(--primary); }
+  .train-btns { display: flex; gap: 8px; }
+  .train-btns button { flex: 1; }
+  .tfb { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px; margin-top: 12px; }
+  .tfb .tfb-title { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+  .tfb.ok .tfb-title { color: var(--green); }
+  .tfb.bad .tfb-title { color: var(--red); }
+  .tfb .tfb-row { font-size: 13px; color: var(--text-sub); margin-top: 5px; line-height: 1.6; word-break: break-word; }
+  .tfb .tfb-row b { color: var(--text); font-size: 15px; }
+  .tfb .tbad { font-style: normal; color: var(--red); text-decoration: line-through; }
+  .tfb .tgood { color: var(--green); font-weight: 700; }
+  .train-stat-row { display: flex; align-items: center; gap: 8px; font-size: 13px; padding: 7px 2px; border-bottom: 1px solid #f0f2f8; }
+  .train-stat-row:last-child { border-bottom: none; }
+  .train-stat-row .ts-name { flex: 1; }
+  .train-stat-row .ts-val { color: var(--text-sub); font-variant-numeric: tabular-nums; }
+
   /* ---------- 统计视图 ---------- */
   .sec-title { font-size: 14px; font-weight: 600; margin: 16px 0 8px; }
   .panel { background: #fff; border-radius: 14px; padding: 12px; box-shadow: 0 2px 10px rgba(28,35,51,.05); overflow-x: auto; }
@@ -596,6 +632,33 @@
         <div><h3>错题重测</h3><small id="qWrongInfo">错题本 0 词</small></div>
         <span class="qc-go">›</span>
       </div>
+
+      <div class="sec-title">专项训练</div>
+      <div class="train-scope">
+        <span>范围</span>
+        <select id="trainScopeSel"></select>
+      </div>
+      <div class="quiz-card" id="qListen">
+        <span class="qc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg></span>
+        <div><h3>听力默写</h3><small id="qListenInfo">听发音，写出听到的英文</small></div>
+        <span class="qc-go">›</span>
+      </div>
+      <div class="quiz-card" id="qCn2En">
+        <span class="qc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9"/><path d="M8 3v2c0 4-2 7-5 8"/><path d="M5 9c1 3 3 5 6 6"/><path d="M13 20l4-11 4 11"/><path d="M14.5 16.5h5"/></svg></span>
+        <div><h3>中译英</h3><small id="qCn2EnInfo">看中文，写出英文</small></div>
+        <span class="qc-go">›</span>
+      </div>
+      <div class="quiz-card" id="qDef">
+        <span class="qc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="11" x2="13" y2="11"/></svg></span>
+        <div><h3>英英释义</h3><small id="qDefInfo">读英文解释，猜出单词</small></div>
+        <span class="qc-go">›</span>
+      </div>
+      <div class="quiz-card" id="qTrainWrong">
+        <span class="qc-icon" style="background:#fdebec;color:var(--red)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><polyline points="3 4 3 9 8 9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16.5" x2="12.01" y2="16.5"/></svg></span>
+        <div><h3>训练错题重测</h3><small id="qTrainWrongInfo">训练错题 0 条</small></div>
+        <span class="qc-go">›</span>
+      </div>
+      <div class="panel" id="trainStatBox" hidden></div>
     </div>
     <div id="quizRun" hidden>
       <div class="quiz-head">
@@ -614,6 +677,25 @@
       </div>
       <div id="quizOpts"></div>
     </div>
+    <div id="trainRun" hidden>
+      <div class="quiz-head">
+        <button class="btn-ghost" id="btnTrainQuit">退出</button>
+        <div class="progress-bar" style="flex:1"><i id="tProgFill"></i></div>
+        <span class="progress-num" id="tProgNum">0/0</span>
+      </div>
+      <div class="quiz-qbox">
+        <div class="train-mode" id="tModeName"></div>
+        <div id="tPrompt"></div>
+      </div>
+      <input class="train-input" id="tInput" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="输入答案">
+      <div class="train-btns">
+        <button class="btn-primary" id="tSubmit">提交答案</button>
+        <button class="btn-ghost" id="tShow">显示答案</button>
+        <button class="btn-ghost" id="tNext" hidden>下一题</button>
+      </div>
+      <div id="tFeedback" hidden></div>
+    </div>
+    <div id="trainResult" hidden></div>
     <div id="quizResult" hidden></div>
   </section>
 
@@ -1019,7 +1101,8 @@ const K = {
   srs: P + '_srs', log: P + '_log', cfg: P + '_cfg', custom: P + '_custom',
   lists: P + '_lists', wrong: P + '_wrong2', revlog: P + '_revlog',
   remind: P + '_lastremind', mig: P + '_mig1', seq: P + '_cseq',
-  perfect: P + '_perfect', everWrong: P + '_everwrong'
+  perfect: P + '_perfect', everWrong: P + '_everwrong',
+  trainWrong: P + '_trainwrong', trainStat: P + '_trainstat'
 };
 const STATE_NAMES = ['未学', '学习中', '已掌握', '易忘'];
 
@@ -1508,6 +1591,7 @@ $('btnImport').onclick = () => {
 // ---------- 测试模块 ----------
 function renderQuizMenu() {
   $('quizMenu').hidden = false; $('quizRun').hidden = true; $('quizResult').hidden = true;
+  $('trainRun').hidden = true; $('trainResult').hidden = true;
   const learned = ALL.filter((d, i) => { const c = S[idOf(i)]; return c && c.s > 0; }).length;
   $('qDailyInfo').textContent = learned >= 4 ? '10 题 · 已学内容为主' : `已学仅 ${learned} 词，至少需 4 词`;
   $('qDaily').classList.toggle('disabled', learned < 4 && ALL.length < 4);
@@ -1518,6 +1602,7 @@ function renderQuizMenu() {
     sel.innerHTML = '<option value="">全部范围（随机 20 题）</option>' +
       groups.map(g => `<option value="${g}">${g}</option>`).join('');
   }
+  renderTrainMenu();
 }
 function makeOpts(id) {
   const i = indexOfId(id), correct = stripTags(ALL[i].zh);
@@ -1627,6 +1712,266 @@ $('quizSpeak').addEventListener('click', e => {
   if (!q) return;
   const d = ALL[indexOfId(q.id)];
   if (d && d.en) playAudio(audioUrl(d.audio || ''), $('quizSpeak'), d.en);
+});
+
+// ================= 专项训练：听力默写 / 中译英 / 英英释义 =================
+const TRAIN_MODES = {
+  listen: { name: '听力默写', tip: '听发音，写出你听到的英文' },
+  cn:     { name: '中译英',   tip: '根据中文写出英文' },
+  def:    { name: '英英释义', tip: '根据英文解释写出对应单词' }
+};
+const TRAIN_N = 20;
+const SPEAK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+
+let trainWrong = jget(K.trainWrong, []);   // [{id, mode, t}] 同一词同一模式只留一条
+let trainStat = Object.assign({}, jget(K.trainStat, {}));
+['listen', 'cn', 'def'].forEach(m => { trainStat[m] = Object.assign({ n: 0, ok: 0 }, trainStat[m] || {}); });
+function saveTrain() { jset(K.trainWrong, trainWrong); jset(K.trainStat, trainStat); }
+
+// 只把英文（拉丁字母）词条纳入训练，中文法条问答与俄语卡自动排除
+function isLatin(s) { return /[A-Za-z\u00C0-\u024F]/.test(String(s)) && !/[\u3400-\u9fff\u0400-\u04ff]/.test(String(s)); }
+function trainEligible(d, mode) {
+  if (!d || !d.en || !isLatin(d.en)) return false;
+  if (mode === 'def') return !!d.def;
+  if (mode === 'cn') return !!d.zh;
+  return true;
+}
+function trainPool(mode, scope) {
+  const ids = [];
+  for (let i = 0; i < ALL.length; i++) {
+    if (scope && ALL[i].group !== scope) continue;
+    if (trainEligible(ALL[i], mode)) ids.push(idOf(i));
+  }
+  return ids;
+}
+function normAnswer(s) {
+  return String(s).toLowerCase()
+    .replace(/[\u2018\u2019\u0060\u00B4]/g, "'")
+    .replace(/[^a-z0-9'\-\s\u00C0-\u024F]/g, ' ')   // 标点、斜杠、中文一律当空格
+    .replace(/\s+/g, ' ').trim();
+}
+// 一条词条可能对应多个可接受答案：显式 alts 字段、斜杠/分号/or 分隔、去括号、去 to/冠词
+function acceptList(d) {
+  const raw = [d.en];
+  if (Array.isArray(d.alts)) raw.push(...d.alts);
+  const out = new Set();
+  raw.forEach(r => {
+    const s = String(r);
+    const cands = [s];
+    s.split(/\s*[\/|;]\s*/).forEach(x => cands.push(x));
+    s.split(/\s+or\s+/i).forEach(x => cands.push(x));
+    cands.push(s.replace(/\([^)]*\)/g, ' '));
+    cands.forEach(x => {
+      const n = normAnswer(x);
+      if (!n) return;
+      out.add(n);
+      if (n.indexOf('to ') === 0) out.add(n.slice(3));
+      out.add(n.replace(/^(the|a|an) /, ''));
+      out.add(n.replace(/\s+/g, ''));
+    });
+  });
+  return [...out];
+}
+function checkAnswer(d, input) {
+  const u = normAnswer(input);
+  if (!u) return false;
+  const list = acceptList(d);
+  const uNoTo = u.indexOf('to ') === 0 ? u.slice(3) : u;
+  return list.includes(u) || list.includes(uNoTo) || list.includes(u.replace(/\s+/g, ''));
+}
+// 逐字符比对，标出用户答案里拼错的部分
+function diffHtml(user, correct) {
+  const a = String(user), b = String(correct);
+  let p = 0;
+  while (p < a.length && p < b.length && a[p].toLowerCase() === b[p].toLowerCase()) p++;
+  let s = 0;
+  while (s < a.length - p && s < b.length - p && a[a.length - 1 - s].toLowerCase() === b[b.length - 1 - s].toLowerCase()) s++;
+  const mid = a.slice(p, a.length - s);
+  const head = esc(a.slice(0, p)), tail = s ? esc(a.slice(a.length - s)) : '';
+  return (head + (mid ? `<em class="tbad">${esc(mid)}</em>` : '') + tail) || '（空）';
+}
+
+let train = null;
+function renderTrainMenu() {
+  const tsel = $('trainScopeSel');
+  if (!tsel.options.length) {
+    tsel.innerHTML = '<option value="">全部范围</option>' +
+      groups.map(g => `<option value="${g}">${g}</option>`).join('');
+    tsel.onchange = renderTrainMenu;
+  }
+  const scope = tsel.value;
+  [['listen', 'qListen', 'qListenInfo'], ['cn', 'qCn2En', 'qCn2EnInfo'], ['def', 'qDef', 'qDefInfo']].forEach(([m, card, info]) => {
+    const n = trainPool(m, scope).length;
+    const el = $(info);
+    if (!n) {
+      el.textContent = m === 'def' ? '该范围暂无英英释义词条' : '该范围暂无可训练词条';
+    } else {
+      el.textContent = `${TRAIN_MODES[m].tip} · 可抽 ${n} 条`;
+    }
+    $(card).classList.toggle('disabled', n === 0);
+  });
+  const wn = trainWrong.length;
+  $('qTrainWrongInfo').textContent = wn ? `训练错题 ${wn} 条 · 按原模式重测` : '暂无训练错题';
+  $('qTrainWrong').classList.toggle('disabled', wn === 0);
+
+  const box = $('trainStatBox');
+  const total = ['listen', 'cn', 'def'].reduce((a, m) => ({ n: a.n + trainStat[m].n, ok: a.ok + trainStat[m].ok }), { n: 0, ok: 0 });
+  if (!total.n) { box.hidden = true; box.innerHTML = ''; return; }
+  const row = (label, s, strong) => {
+    const acc = s.n ? Math.round(s.ok / s.n * 100) : 0;
+    return `<div class="train-stat-row"><span class="ts-name"${strong ? ' style="font-weight:700"' : ''}>${label}</span>
+      <span class="ts-val">${s.n} 题 · 对 ${s.ok} · 正确率 ${acc}%</span></div>`;
+  };
+  box.innerHTML = '<div class="sec-title" style="margin:0 0 6px">训练统计</div>' +
+    row('合计', total, true) + row('听力默写', trainStat.listen) + row('中译英', trainStat.cn) + row('英英释义', trainStat.def);
+  box.hidden = false;
+}
+
+function startTrain(mode) {
+  const scope = $('trainScopeSel').value;
+  let qs = [];
+  if (mode === 'mix') {
+    qs = shuffleArr(trainWrong.slice()).slice(0, TRAIN_N).map(w => ({ id: w.id, mode: w.mode }));
+  } else {
+    const pool = trainPool(mode, scope);
+    if (!pool.length) { alert(TRAIN_MODES[mode].name + '：该范围暂无可用词条'); return; }
+    qs = shuffleArr(pool).slice(0, Math.min(TRAIN_N, pool.length)).map(id => ({ id, mode }));
+  }
+  if (!qs.length) { alert('暂无可训练的题目'); return; }
+  train = { mode, qs, cur: 0, ok: 0, wrongs: [], answered: false };
+  showView('viewQuiz');
+  $('quizMenu').hidden = true; $('quizResult').hidden = true; $('quizRun').hidden = true;
+  $('trainResult').hidden = true; $('trainRun').hidden = false;
+  renderTrainQ();
+}
+
+function renderTrainQ() {
+  const q = train.qs[train.cur], d = ALL[indexOfId(q.id)];
+  train.answered = false;
+  $('tProgFill').style.width = (train.cur / train.qs.length * 100) + '%';
+  $('tProgNum').textContent = `${train.cur + 1}/${train.qs.length}`;
+  $('tModeName').textContent = TRAIN_MODES[q.mode].name + (train.mode === 'mix' ? ' · 错题重测' : '');
+  const prompt = $('tPrompt');
+  if (q.mode === 'listen') {
+    prompt.innerHTML = `<button class="train-say" id="tSay" title="播放发音" aria-label="播放发音">${SPEAK_SVG}</button>
+      <div class="train-hint">点击喇叭听发音，可重复播放；输入你听到的英文</div>`;
+    $('tSay').onclick = e => { e.stopPropagation(); playAudio(audioUrl(d.audio || ''), $('tSay'), d.en); };
+  } else if (q.mode === 'cn') {
+    prompt.innerHTML = `<div class="train-cn">${esc(stripTags(d.zh))}</div>
+      <div class="train-hint">根据中文写出对应英文</div>`;
+  } else {
+    prompt.innerHTML = `<div class="train-def">${esc(d.def)}</div>
+      <div class="train-hint">根据英文解释写出对应单词</div>`;
+  }
+  const inp = $('tInput');
+  inp.value = ''; inp.readOnly = false;
+  $('tSubmit').hidden = false; $('tSubmit').disabled = false;
+  $('tShow').hidden = false;
+  $('tNext').hidden = true;
+  $('tFeedback').hidden = true; $('tFeedback').innerHTML = '';
+  try { inp.focus(); } catch (e) {}
+}
+
+function trainDetail(d) {
+  let html = `<div class="tfb-row">正确答案：<b class="tgood">${esc(d.en)}</b></div>`;
+  if (d.ipa) html += `<div class="tfb-row">音标：${esc(d.ipa)}</div>`;
+  if (d.pos) html += `<div class="tfb-row">词性：${esc(d.pos)}</div>`;
+  if (d.zh) html += `<div class="tfb-row">中文：${esc(stripTags(d.zh))}</div>`;
+  if (d.def) html += `<div class="tfb-row">释义：${esc(d.def)}</div>`;
+  if (d.ex && d.ex.en) html += `<div class="tfb-row">例句：${esc(d.ex.en)}${d.ex.zh ? '　' + esc(d.ex.zh) : ''}</div>`;
+  return html;
+}
+function showTrainFeedback(q, d, input, ok, revealed) {
+  let html = `<div class="tfb ${ok ? 'ok' : 'bad'}">
+    <div class="tfb-title">${ok ? '回答正确' : revealed ? '已显示答案' : '答案不完全正确'}</div>`;
+  if (!ok && input) html += `<div class="tfb-row">你的答案：${diffHtml(input, d.en)}</div>`;
+  html += trainDetail(d) + '</div>';
+  $('tFeedback').innerHTML = html;
+  $('tFeedback').hidden = false;
+}
+function recordTrainWrong(q, id) {
+  if (!trainWrong.some(w => w.id === id && w.mode === q.mode)) trainWrong.push({ id, mode: q.mode, t: dstr() });
+  wrongSet.add(id);
+  localStorage.setItem(K.everWrong, '1');
+  const c = getC(id); c.w++; S[id] = c;
+  trainStat[q.mode].n++;
+}
+function submitTrain() {
+  if (!train || train.answered) return;
+  const q = train.qs[train.cur], d = ALL[indexOfId(q.id)];
+  const input = $('tInput').value;
+  if (!input.trim()) { try { $('tInput').focus(); } catch (e) {} return; }
+  train.answered = true;
+  const ok = checkAnswer(d, input.trim());
+  const id = q.id;
+  if (ok) {
+    train.ok++;
+    trainStat[q.mode].n++; trainStat[q.mode].ok++;
+    const c = getC(id); c.r++; if (c.s === 0) c.s = 1; c.last = dstr(); S[id] = c;
+    trainWrong = trainWrong.filter(w => !(w.id === id && w.mode === q.mode));
+  } else {
+    train.wrongs.push({ id, mode: q.mode, input: input.trim() });
+    recordTrainWrong(q, id);
+  }
+  record('q'); saveAll(); saveTrain();
+  $('tInput').readOnly = true;
+  $('tSubmit').hidden = true; $('tShow').hidden = true; $('tNext').hidden = false;
+  try { $('tInput').focus(); } catch (e) {}
+  showTrainFeedback(q, d, input.trim(), ok, false);
+}
+function showTrainAnswer() {
+  if (!train || train.answered) return;
+  const q = train.qs[train.cur], d = ALL[indexOfId(q.id)];
+  train.answered = true;
+  train.wrongs.push({ id: q.id, mode: q.mode, input: '' });
+  recordTrainWrong(q, q.id);
+  record('q'); saveAll(); saveTrain();
+  $('tInput').readOnly = true;
+  $('tSubmit').hidden = true; $('tShow').hidden = true; $('tNext').hidden = false;
+  try { $('tInput').focus(); } catch (e) {}
+  showTrainFeedback(q, d, '', false, true);
+}
+function nextTrain() {
+  if (!train || !train.answered) return;
+  train.cur++;
+  if (train.cur >= train.qs.length) finishTrain(); else renderTrainQ();
+}
+function finishTrain() {
+  $('trainRun').hidden = true;
+  const n = train.qs.length, ok = train.ok;
+  const acc = n ? Math.round(ok / n * 100) : 0;
+  const wrongHtml = train.wrongs.slice(0, 30).map(w => {
+    const d = ALL[indexOfId(w.id)];
+    return `<div class="wrong-item"><b>${esc(d.en)}</b>
+      <span style="font-size:12px">${TRAIN_MODES[w.mode].name}</span><br>
+      <span>${esc(stripTags(d.zh || ''))}</span></div>`;
+  }).join('');
+  $('trainResult').innerHTML = `<div class="quiz-result">
+    <div class="score">${ok} / ${n}</div>
+    <p style="color:var(--text-sub);font-size:13px;margin:6px 0 14px">正确率 ${acc}% · ${n - ok ? '错题已收入训练错题本' : '全部答对，继续保持'}</p>
+    ${wrongHtml ? '<div style="text-align:left;margin-bottom:14px"><b style="font-size:13px">本次错题</b>' + wrongHtml + '</div>' : ''}
+    <button class="btn-primary" id="trRetry" style="width:100%;margin-bottom:8px">再练一次</button>
+    <button class="btn-ghost" id="trBack" style="width:100%">返回测试菜单</button>
+  </div>`;
+  $('trainResult').hidden = false;
+  const mode = train.mode;
+  $('trRetry').onclick = () => startTrain(mode);
+  $('trBack').onclick = renderQuizMenu;
+}
+
+$('qListen').onclick = () => startTrain('listen');
+$('qCn2En').onclick = () => startTrain('cn');
+$('qDef').onclick = () => startTrain('def');
+$('qTrainWrong').onclick = () => { if (trainWrong.length) startTrain('mix'); };
+$('btnTrainQuit').onclick = renderQuizMenu;
+$('tSubmit').onclick = submitTrain;
+$('tShow').onclick = showTrainAnswer;
+$('tNext').onclick = nextTrain;
+$('tInput').addEventListener('keydown', e => {
+  if (e.key !== 'Enter') return;
+  e.preventDefault();
+  if (!train) return;
+  if (train.answered) nextTrain(); else submitTrain();
 });
 
 // ---------- 统计模块 ----------
